@@ -12,17 +12,36 @@
 
 ### 使用场景 / 对你有什么帮助
 
-- **解决什么问题**：知道 AI 很火，但不知道自己的岗位先试什么。
-- **适合谁**：教师、财务、运营、HR、行政、销售、产品、客服、市场、项目经理等；或说不清岗位、但能说出每天最花时间的事的人。
+- **解决什么问题**：知道 AI 很火，但不知道自己的岗位先试什么（覆盖 10 个高频岗位）。
+- **适合谁**：教师、财务 / 会计、新媒体运营、HR、行政、销售、产品经理、客服、市场 / 品牌、项目经理；或说不清岗位、但能说出每天最花时间的事的人。
 - **不适合**：直接代写周报、改简历、分析某份表格、做网页（应去做具体任务，或换对应 skill）。
+
+### 覆盖哪 10 个岗位
+
+内容来自本 skill 的 `references/jobs.md`。挑选标准：高频、省时明显、出错风险低、结果好核对。尚未发布的办公 skill 标「规划中」。
+
+| 岗位 | 3 个推荐场景 | 指向的 skill |
+| --- | --- | --- |
+| 教师 | 备课 PPT 大纲；出题与评分标准；家长通知 | PPT（规划中）· prompt-coach |
+| 财务 / 会计 | 报表数据体检；差异分析说明；报销制度问答稿 | 数据分析（规划中） |
+| 新媒体运营 | 封面与配图说明；选题清单；短视频口播剪辑 | 设计（规划中）· ai-video-skills（规划中） |
+| HR | 岗位 JD；面试问题清单；培训课件 | prompt-coach · PPT（规划中） |
+| 行政 | 通知与公告；会议纪要；活动海报 | prompt-coach · 设计（规划中） |
+| 销售 | 客户跟进话术；周报；报价对比表 | prompt-coach · 数据分析（规划中） |
+| 产品经理 | 需求文档初稿；竞品对比表；评审 PPT | PPT（规划中）· 数据分析（规划中） |
+| 客服 | 常见问题回复库；投诉回复润色；问题分类统计 | prompt-coach · 数据分析（规划中） |
+| 市场 / 品牌 | 活动方案；宣传片脚本；数据复盘 | ai-video-skills（规划中）· 数据分析（规划中） |
+| 项目经理 | 周报与进度汇报；风险清单；复盘 PPT | PPT（规划中）· prompt-coach |
+
+如果你的岗位不在上表：会先追问「每天最花时间的三件事」，再按事情归类到相近场景，而不是硬套岗位名。
 
 ### 怎么用
 
-打开本 skill 后，可以直接这样问（示范）：
+打开本 skill 后，可以直接这样问（示范，均来自上表岗位）：
 
 - 「我是小学老师，AI 能帮我干啥？」
-- 「做财务的怎么用 AI 提效？」
-- 「我是 HR，给我 3 个 AI 用法」
+- 「新媒体运营用 AI 先从哪开始？」
+- 「做市场 / 品牌的，给我 3 个 AI 场景」
 
 ### 它会怎么做
 
@@ -74,17 +93,36 @@ zip -r ai-for-my-job.zip ai-for-my-job/
 
 ### When it helps / How it helps you
 
-- **Problem**: AI is everywhere, but it is unclear which job scenarios to try first.
-- **Who**: teachers, finance, ops, HR, admin, sales, PMs, support, marketing, project managers; or anyone who can name their three most time-consuming tasks.
+- **Problem**: AI is everywhere, but it is unclear which job scenarios to try first (covers 10 high-frequency roles).
+- **Who**: teacher; finance / accounting; new-media operations; HR; admin; sales; product manager; customer support; marketing / brand; project manager—or anyone who can name their most time-consuming daily tasks.
 - **Not for**: writing a weekly report for you, rewriting a resume, analyzing a specific spreadsheet, or building a page.
+
+### Which 10 roles are covered
+
+From this skill’s `references/jobs.md`. Selection bar: frequent, time-saving, low-risk, easy to check. Office skills not shipped yet are marked “planned”.
+
+| Role | Three scenarios | Points to |
+| --- | --- | --- |
+| Teacher | Lesson PPT outline; quiz + rubric; parent notice | PPT (planned) · prompt-coach |
+| Finance / accounting | Report data checkup; variance write-up; reimbursement FAQ draft | Data analysis (planned) |
+| New-media operations | Cover/image brief; topic list; short talking-head edit | Design (planned) · ai-video-skills (planned) |
+| HR | Job JD; interview question list; training deck | prompt-coach · PPT (planned) |
+| Admin | Notice/announcement; meeting notes; event poster | prompt-coach · Design (planned) |
+| Sales | Follow-up scripts; weekly report; quote comparison table | prompt-coach · Data analysis (planned) |
+| Product manager | Requirements draft; competitor table; review PPT | PPT (planned) · Data analysis (planned) |
+| Customer support | FAQ reply bank; complaint reply polish; issue classification stats | prompt-coach · Data analysis (planned) |
+| Marketing / brand | Campaign plan; promo script; data retro | ai-video-skills (planned) · Data analysis (planned) |
+| Project manager | Weekly progress report; risk list; retro PPT | PPT (planned) · prompt-coach |
+
+If your role is not in the table: the skill asks for your three most time-consuming daily tasks and maps those tasks to nearby scenarios instead of forcing a job title.
 
 ### How to use it
 
-After you turn the skill on, try prompts like:
+After you turn the skill on, try prompts like (all from the table above):
 
 - "I am an elementary teacher. What can AI help with?"
-- "How can finance staff use AI first?"
-- "I work in HR. Give me three AI use cases"
+- "I do new-media operations. Where should I start with AI?"
+- "I work in marketing / brand. Give me three AI scenarios."
 
 ### What it does
 

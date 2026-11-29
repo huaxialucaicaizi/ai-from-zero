@@ -8,33 +8,87 @@
 
 ## 中文
 
-**prompt-coach · 提问教练**：教你把需求说清楚：最多追问 3 个问题，写出可复制提示词，并逐块说明为什么这样写。
+**prompt-coach · 提问教练**：面向 20 个高频办公场景——写周报、纪要、通知、邮件、方案时不知道怎么跟 AI 提需求，它先对上场景，再最多追问 3 问，写出可复制提示词并说明为什么。
 
 ### 使用场景 / 对你有什么帮助
 
-- **解决什么问题**：AI 总答非所问；提示词太空；想搞懂常见 AI 术语。
-- **适合谁**：要写周报、纪要、通知等办公提示词的人；想改进现有提示词的人。
+- **解决什么问题**：办公里跟 AI 提需求太模糊（「帮我写周报」「发个通知」），结果答非所问；也覆盖改进提示词、答非所问排查，以及常见 AI 术语。
+- **适合谁**：要写周报、纪要、通知、邮件、方案、培训、文案、表格说明等办公材料的人。
 - **不适合**：直接替你写完整周报/演示文稿/网页；也不教复杂框架语法。
+
+### 覆盖哪 20 个办公场景
+
+内容来自本 skill 的 `references/scenes.md`（全部为虚构示例，只演示「说清目标 / 读者 / 格式」的差别）。先对上场景，再用该场景「说清后」的要点写提示词。
+
+#### 汇报总结
+
+| 场景 | 模糊说法 → 说清后要点 |
+| --- | --- |
+| 周报 | 帮我写周报 → 读者=直属领导；先结论后事项；列出本周 3 件事+风险 1 条；200–300 字 |
+| 月报 / 季度总结 | 写个总结 → 时间范围、关键指标只引用用户粘贴数字、结构：成果/问题/下季计划 |
+| 述职报告 | 写述职 → 时间范围、先结论、成果用用户数字、反思与计划分开 |
+| 长文档摘要 | 总结一下 → 目标读者、摘要长度、必须保留的章节；不确定处列出 |
+
+#### 沟通通知
+
+| 场景 | 模糊说法 → 说清后要点 |
+| --- | --- |
+| 会议纪要 | 整理一下会议 → 出席人、决议、待办（谁/截止日期）、未决议题；不补用户没说的决定 |
+| 部门通知 | 发个通知 → 对象、生效时间、要做什么、联系人；语气正式；≤150 字 |
+| 邮件回复 | 回这封邮件 → 粘贴来信；态度（同意/婉拒/要信息）；3 段：致谢-答复-下一步 |
+| 英文邮件润色 | 润色一下 → 保留原意、正式商务、标出改动意图 |
+
+#### 方案与培训
+
+| 场景 | 模糊说法 → 说清后要点 |
+| --- | --- |
+| 活动方案 | 做个活动方案 → 目标人数未知则标待确认；含目标、流程、物料、风险；不编预算 |
+| 培训大纲 | 培训怎么讲 → 受众职级、时长、每段目标；附课后自测 3 题 |
+| PPT 大纲 | 做 PPT → 页数上限、每页一观点、禁止堆砌形容词 |
+
+#### 内容文案
+
+| 场景 | 模糊说法 → 说清后要点 |
+| --- | --- |
+| 公众号初稿 | 写篇文章 → 读者、标题备选 3、结构、禁止绝对化承诺 |
+| 小红书文案 | 写条笔记 → 字数、钩子、正文、标签占位；不虚构体验 |
+| 海报文案 | 想句广告语 → 主标题≤12 字、副文案、CTA；品牌语气由用户指定 |
+| 产品介绍 | 介绍一下产品 → 受众、3 个卖点对应用户材料、不编客户名 |
+
+#### 数据与表格
+
+| 场景 | 模糊说法 → 说清后要点 |
+| --- | --- |
+| Excel 公式求助 | 公式怎么写 → 粘贴表头与样例行；说明期望结果；给出公式+一句解释 |
+| 数据解读说明 | 看看这表 → 只基于粘贴数据；结论+3 条依据；质量问题单独提醒 |
+
+#### 人事与文档
+
+| 场景 | 模糊说法 → 说清后要点 |
+| --- | --- |
+| 客户回复话术 | 怎么回客户 → 场景（投诉/询价）、语气、必须包含的信息、禁止承诺 |
+| 面试问题设计 | 出面试题 → 岗位、级别、考察点；每题追问方向；不涉及歧视性问题 |
+| 合同条款通俗解读 | 这合同啥意思 → 声明不替代法律意见；逐条白话；风险标「需法务确认」 |
 
 ### 怎么用
 
-打开本 skill 后，可以直接这样问（示范）：
+打开本 skill 后，可以直接这样问（示范，均为上表办公场景）：
 
-- 「帮我把这段提示词改清楚」
-- 「想让 AI 写会议纪要，该怎么问？」
-- 「为什么 AI 总是答非所问？」
+- 「想让 AI 写周报，该怎么问才不会太空？」
+- 「部门通知怎么跟 AI 说清楚对象和生效时间？」
+- 「帮我把『整理一下会议』改成能写出可用纪要的提示词」
 
 ### 它会怎么做
 
-1. 最多追问 3 个问题：目标、读者、格式（已说清的不问）。
-2. 给出一段可直接复制的中文提示词。
-3. 逐块标注为什么这样写（对应 `references/basics.md` 的官方建议），并附 5 条自检清单。
+1. 先对应到 `references/scenes.md` 里的场景；对上就把该场景「说清后」要点当作依据。
+2. 最多追问 3 个问题：目标、读者、格式（已说清或场景要点已覆盖的不问）。
+3. 给出可复制中文提示词，逐块标注为什么（对应 `references/basics.md`），并附 5 条自检清单。
 
 ### 输出长什么样
 
 以虚构示例说明（全部为虚构示例）：
 
-用户说「AI 写的周报太空了」。教练问清读者与篇幅后，给出含结构约束的提示词，并说明为什么要先写结论、为什么禁止编造未提供的数据。详见 `examples/weekly-report-fictional.md`。
+用户说「AI 写的周报太空了」。教练对上「周报」场景后，按「读者=领导、先结论、3 件事+1 风险」等要点追问并成稿，说明为什么要先写结论、为什么禁止编造未提供的数据。详见 `examples/weekly-report-fictional.md`。
 
 ### 安装（默认 Claude 桌面版）
 
@@ -58,6 +112,10 @@ zip -r prompt-coach.zip prompt-coach/
 - 不替用户直接完成任务正文。
 - 触发适配结果：**待 Mac 实测**。
 
+### 术语表（附）
+
+常见 AI 黑话见 `references/glossary.md`（token、模型、提示词、上下文窗口、幻觉、多模态、Agent、MCP、skill、API、API Key、插件 / 连接器）。需要时再打开，不是主流程。
+
 ### 作者
 
 **华夏路菜菜子**：前大厂 AI 产品增长，现 AI 创业者。
@@ -70,33 +128,87 @@ zip -r prompt-coach.zip prompt-coach/
 
 ## English
 
-**prompt-coach · prompt coach**: Teaches you to ask clearly: at most three follow-up questions, a copy-ready prompt, and a short note on why each part is there.
+**prompt-coach · prompt coach**: Built around 20 high-frequency office scenes—weekly reports, meeting notes, notices, email, plans—when you do not know how to ask AI. It matches a scene first, asks at most three questions, then writes a copy-ready prompt and explains why.
 
 ### When it helps / How it helps you
 
-- **Problem**: answers miss the point; prompts are vague; AI jargon is confusing.
-- **Who**: people writing office prompts (weekly reports, notes, notices) or improving an existing prompt.
+- **Problem**: office asks to AI are too vague (“write my weekly report”, “send a notice”), so answers miss the point; also covers prompt cleanup and common AI terms.
+- **Who**: people drafting weekly reports, notes, notices, email, plans, training outlines, copy, or table explanations.
 - **Not for**: writing the full deliverable for you, or teaching heavy prompt frameworks.
+
+### Which 20 office scenes are covered
+
+From this skill’s `references/scenes.md` (all fictional examples showing clear goal / reader / format). Match a scene first, then use that scene’s “clear” tips.
+
+#### Reports and summaries
+
+| Scene | Vague → clear tips |
+| --- | --- |
+| Weekly report | “Write my weekly report” → reader = manager; conclusion first; 3 items + 1 risk; 200–300 words |
+| Monthly / quarterly summary | “Write a summary” → time range; metrics only from pasted numbers; wins / issues / next plan |
+| Performance review write-up | “Write my review” → time range; conclusion first; use user numbers; separate reflection and plan |
+| Long-document summary | “Summarize this” → target reader; length; must-keep sections; list uncertainties |
+
+#### Communication and notices
+
+| Scene | Vague → clear tips |
+| --- | --- |
+| Meeting notes | “Clean up the meeting” → attendees; decisions; owners/due dates; open items; no invented decisions |
+| Department notice | “Send a notice” → audience; effective time; action; contact; formal tone; ≤150 Chinese characters |
+| Email reply | “Reply to this email” → paste the incoming mail; stance; thanks–answer–next step |
+| English email polish | “Polish this” → keep meaning; formal business tone; mark what changed and why |
+
+#### Plans and training
+
+| Scene | Vague → clear tips |
+| --- | --- |
+| Campaign plan | “Make an event plan” → mark unknown headcount as to-confirm; goals, flow, materials, risks; no invented budget |
+| Training outline | “How should I teach this?” → audience level; duration; goals per section; 3 quiz items |
+| PPT outline | “Make a PPT” → page cap; one point per page; no adjective stacking |
+
+#### Content and copy
+
+| Scene | Vague → clear tips |
+| --- | --- |
+| Public-account draft | “Write an article” → reader; 3 title options; structure; no absolute promises |
+| Xiaohongshu note | “Write a note” → length; hook; body; tag placeholders; no invented experiences |
+| Poster copy | “Need a slogan” → main title ≤12 Chinese characters; subcopy; CTA; brand tone from user |
+| Product intro | “Introduce the product” → audience; 3 selling points from user materials; no invented customer names |
+
+#### Data and tables
+
+| Scene | Vague → clear tips |
+| --- | --- |
+| Excel formula help | “How do I write the formula?” → paste headers and sample rows; expected result; formula + one-line explain |
+| Data interpretation | “Look at this table” → only pasted data; conclusion + 3 reasons; call out data-quality issues |
+
+#### People ops and documents
+
+| Scene | Vague → clear tips |
+| --- | --- |
+| Customer reply script | “How do I reply?” → complaint/inquiry; tone; must-include facts; forbidden promises |
+| Interview questions | “Write interview questions” → role; level; what to probe; follow-ups; no discriminatory items |
+| Contract plain-language read | “What does this contract mean?” → not legal advice; plain bullets; risks marked for legal review |
 
 ### How to use it
 
-After you turn the skill on, try prompts like:
+After you turn the skill on, try office-scene prompts like:
 
-- "Help me clarify this prompt"
-- "How should I ask AI to write meeting notes?"
-- "Why does AI keep missing the point?"
+- "How should I ask AI to write a weekly report that is not empty?"
+- "How do I tell AI the audience and effective date for a department notice?"
+- "Turn ‘clean up the meeting’ into a prompt that can produce usable meeting notes."
 
 ### What it does
 
-1. Ask at most three questions: goal, reader, format (skip what is already clear).
-2. Write one copy-ready Chinese prompt.
-3. Annotate each block against `references/basics.md`, then attach a five-item self-check.
+1. Match a scene in `references/scenes.md` first; use that scene’s “clear” tips as the base.
+2. Ask at most three questions: goal, reader, format (skip what is already clear or covered by the scene).
+3. Write one copy-ready Chinese prompt, annotate each block against `references/basics.md`, and attach a five-item self-check.
 
 ### What the output looks like
 
 Fictional example only:
 
-The user says weekly reports from AI feel empty. After clarifying reader and length, the coach returns a structured prompt and explains why conclusion-first and “do not invent numbers” matter. See `examples/weekly-report-fictional.md`.
+The user says weekly reports from AI feel empty. After matching the weekly-report scene, the coach follows “manager as reader, conclusion first, 3 items + 1 risk”, then explains why those constraints matter. See `examples/weekly-report-fictional.md`.
 
 ### Install (Claude Desktop by default)
 
@@ -119,6 +231,10 @@ If this skill has a single-file edition under `dist/single-file/`, you can also 
 - Scenes and samples are fictional examples.
 - Does not complete the underlying task for you.
 - Trigger adaptation: **To be tested on Mac**.
+
+### Glossary (appendix)
+
+Common AI terms live in `references/glossary.md` (token, model, prompt, context window, hallucination, multimodal, Agent, MCP, skill, API, API Key, plugin / connector). Open it when needed; it is not the main path.
 
 ### Author
 

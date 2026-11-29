@@ -67,8 +67,8 @@ Learn AI from zero, step by step: find the right creators, tech media, and cours
 
 | skill | 完成度 | 对你有什么帮助 | 一句话 |
 | --- | --- | --- | --- |
-| [**ai-for-my-job · 岗位场景**](./ai-for-my-job/) | 完整 | 不知道 AI 能帮自己的工作做什么，它帮你找到马上能用上的场景。 | 说出职业，拿到 3 个先试场景和可复制提示词 |
-| [**prompt-coach · 提问教练**](./prompt-coach/) | 完整 | AI 总答非所问，它教你把问题问清楚，拿到能用的答案。 | 最多追问 3 问，写出提示词并逐块说明为什么 |
+| [**ai-for-my-job · 岗位场景**](./ai-for-my-job/) | 完整 | 不知道 AI 能帮自己的工作做什么；覆盖 10 个高频岗位，帮你找到马上能用上的场景。 | 说出职业，拿到 3 个先试场景和可复制提示词 |
+| [**prompt-coach · 提问教练**](./prompt-coach/) | 完整 | 写周报、纪要、通知等时不知道怎么问；覆盖 20 个高频办公场景，教你把问题问清楚。 | 先对上场景，最多追问 3 问，写出提示词并逐块说明为什么 |
 | [**ai-sources · 信息源导航**](./ai-sources/) | 完整 | 信息太多不知道信谁，它帮你找到靠谱的一手消息，避开割韭菜的课。 | 官方一手源 + 课程避坑判断标准 |
 | [**setup-doctor · 安装排障**](./setup-doctor/) | 完整 | 装 AI 产品卡住了，它帮你查出原因、按官方方法修好。 | Mac 自检 + 报错库（含官方出处） |
 | [**first-build · 第一个作品**](./first-build/) | 完整 | 没写过代码也能做出第一个自己的小网页，建立信心。 | 一句话做可双击打开的单文件网页 |
@@ -255,8 +255,8 @@ Office skills for decks, data, design, and video hang under “use at work” in
 
 | skill | Status | How it helps you | One line |
 | --- | --- | --- | --- |
-| [**ai-for-my-job · job scenarios**](./ai-for-my-job/) | complete | Not sure what AI can do for your job? It finds scenarios you can use right away. | Name a role; get three first scenarios and copy-ready prompts |
-| [**prompt-coach · prompt coach**](./prompt-coach/) | complete | AI keeps missing the point? It teaches you to ask clearly and get answers you can use. | Ask at most three questions; write a prompt and explain each part |
+| [**ai-for-my-job · job scenarios**](./ai-for-my-job/) | complete | Not sure what AI can do for your job? Covers 10 high-frequency roles and finds scenarios you can use right away. | Name a role; get three first scenarios and copy-ready prompts |
+| [**prompt-coach · prompt coach**](./prompt-coach/) | complete | Stuck asking AI for weekly reports, notes, or notices? Covers 20 office scenes and teaches clear asks. | Match a scene first, ask at most three questions, write the prompt and explain each part |
 | [**ai-sources · source guide**](./ai-sources/) | complete | Too much noise to know whom to trust? It points you to reliable first-hand sources and helps you avoid overhyped courses. | First-party official sources plus a course red-flag checklist |
 | [**setup-doctor · setup doctor**](./setup-doctor/) | complete | Stuck installing an AI product? It finds the cause and fixes it the official way. | Mac self-check plus an error library with official sources |
 | [**first-build · first build**](./first-build/) | complete | Never coded? Build your first small web page anyway and gain confidence. | One sentence to a single-file page you can open locally |
