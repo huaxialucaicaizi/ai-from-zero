@@ -52,6 +52,15 @@ def validate_skill(name: str) -> None:
     skill_md = skill_dir / "SKILL.md"
     if not skill_md.exists():
         fail(f"missing {skill_md}")
+    readme = skill_dir / "README.md"
+    if not readme.exists():
+        fail(f"missing {readme} (folder preview page required)")
+    readme_text = readme.read_text(encoding="utf-8")
+    if "[中文](#zh)" not in readme_text or "[English](#en)" not in readme_text:
+        fail(f"{readme}: need top language switch [中文](#zh) | [English](#en)")
+    if "虚构示例" not in readme_text:
+        fail(f"{readme}: Chinese section must mention 虚构示例 where samples appear")
+
 
     fm, content = parse_frontmatter(skill_md)
     if fm.get("name") != name:

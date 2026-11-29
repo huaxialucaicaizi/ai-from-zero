@@ -1,6 +1,7 @@
 ---
 name: ai-for-my-job
-description: "Use when someone names their job or role and asks what AI can do for it. Returns the three scenarios worth trying first, each with a copy-ready prompt and a pointer to the matching office skill. Does not perform the task itself. 用户说出职业或岗位、问 AI 能帮这个岗位做什么时用。"---
+description: "Use when someone names their job or role and asks what AI can do for it. Returns the three scenarios worth trying first, each with a copy-ready prompt and a pointer to the matching office skill. Does not perform the task itself. 用户说出职业或岗位、问 AI 能帮这个岗位做什么时用。"
+---
 
 # ai-for-my-job · 我的岗位能用 AI 做什么
 

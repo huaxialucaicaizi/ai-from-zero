@@ -166,7 +166,7 @@ ai-from-zero/
 ├── LICENSE                          # Apache-2.0
 ├── docs/learning-path.md
 ├── dist/single-file/                # CI 生成的单文件版
-├── ai-sources/
+├── ai-sources/                      # 含 README.md 说明页
 ├── ai-for-my-job/
 ├── prompt-coach/
 ├── setup-doctor/
@@ -182,6 +182,7 @@ ai-from-zero/
 │   └── build_single_file.py
 └── .github/workflows/ci.yml
 ```
+（六个 skill 文件夹内均有 `README.md`，点进 GitHub 目录即可阅读中英说明。）
 
 <a id="zh-contrib"></a>
 ### 贡献
@@ -353,7 +354,7 @@ ai-from-zero/
 ├── LICENSE                          # Apache-2.0
 ├── docs/learning-path.md
 ├── dist/single-file/                # CI-built paste editions
-├── ai-sources/
+├── ai-sources/                      # each skill folder includes README.md
 ├── ai-for-my-job/
 ├── prompt-coach/
 ├── setup-doctor/
@@ -369,6 +370,7 @@ ai-from-zero/
 │   └── build_single_file.py
 └── .github/workflows/ci.yml
 ```
+(Each of the six skill folders has a bilingual `README.md` for GitHub folder previews.)
 
 <a id="en-contrib"></a>
 ### Contributing

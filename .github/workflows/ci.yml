@@ -2,9 +2,10 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, "cursor/**"]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 jobs:
   validate:
@@ -33,10 +34,10 @@ jobs:
           args: >-
             --verbose
             --no-progress
-          --max-retries 5
-          --retry-wait-time 3
-          --timeout 20
-          --accept 200,204,206,429
+            --max-retries 5
+            --retry-wait-time 3
+            --timeout 20
+            --accept 200,204,206,429
             --exclude-mail
             --exclude 'https://github.com/huaxialucaicaizi/ai-from-zero/(issues|discussions|security)'
             --exclude 'https://linux.do'

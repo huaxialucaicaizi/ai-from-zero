@@ -1,6 +1,7 @@
 ---
 name: prompt-coach
-description: "Use when someone wants to learn to ask AI clearly, improve a prompt, fix answers that miss the point, or understand an AI term. Asks at most three questions (goal, reader, format), writes the prompt, annotates why each part is there, and ends with a self-check list. 想学怎么说清需求、改进提示词、抱怨答非所问，或问 AI 术语时用。"---
+description: "Use when someone wants to learn to ask AI clearly, improve a prompt, fix answers that miss the point, or understand an AI term. Asks at most three questions (goal, reader, format), writes the prompt, annotates why each part is there, and ends with a self-check list. 想学怎么说清需求、改进提示词、抱怨答非所问，或问 AI 术语时用。"
+---
 
 # prompt-coach · 提示词教练
 
