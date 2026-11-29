@@ -8,7 +8,7 @@
 
 ## 中文
 
-****first-build · 第一个作品****：用一句话做出可双击打开的单文件网页（个人页或小工具），每一步讲清在做什么，最后教你截图或分享。
+**first-build · 第一个作品**：用一句话做出可双击打开的单文件网页（个人页或小工具），每一步讲清在做什么，最后教你截图或分享。
 
 ### 使用场景 / 对你有什么帮助
 
@@ -70,7 +70,7 @@ zip -r first-build.zip first-build/
 
 ## English
 
-****first-build · first build****: Build a single-file page you can open locally from one sentence (personal page or mini tool), explain each step, then share via screenshot or link.
+**first-build · first build**: Build a single-file page you can open locally from one sentence (personal page or mini tool), explain each step, then share via screenshot or link.
 
 ### When it helps / How it helps you
 

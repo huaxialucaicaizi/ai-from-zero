@@ -8,7 +8,7 @@
 
 ## 中文
 
-****ai-for-my-job · 岗位场景****：当你说出自己的职业时，帮你挑出 3 个最值得先试的 AI 场景，并附上可复制提示词；它不替你直接做完具体任务。
+**ai-for-my-job · 岗位场景**：当你说出自己的职业时，帮你挑出 3 个最值得先试的 AI 场景，并附上可复制提示词；它不替你直接做完具体任务。
 
 ### 使用场景 / 对你有什么帮助
 
@@ -70,7 +70,7 @@ zip -r ai-for-my-job.zip ai-for-my-job/
 
 ## English
 
-****ai-for-my-job · job scenarios****: When you name your job, it picks three AI scenarios worth trying first, each with a copy-ready prompt. It does not perform the task for you.
+**ai-for-my-job · job scenarios**: When you name your job, it picks three AI scenarios worth trying first, each with a copy-ready prompt. It does not perform the task for you.
 
 ### When it helps / How it helps you
 

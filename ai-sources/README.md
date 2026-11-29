@@ -8,7 +8,7 @@
 
 ## 中文
 
-****ai-sources · 信息源导航****：帮零基础的人找到靠谱的一手 AI 信息源，并按清单评估付费课或博主页面，避免被营销话术带着走。
+**ai-sources · 信息源导航**：帮零基础的人找到靠谱的一手 AI 信息源，并按清单评估付费课或博主页面，避免被营销话术带着走。
 
 ### 使用场景 / 对你有什么帮助
 
@@ -70,7 +70,7 @@ zip -r ai-sources.zip ai-sources/
 
 ## English
 
-****ai-sources · source guide****: Helps beginners find trustworthy first-party AI sources and evaluate paid courses or creator pages against a checklist.
+**ai-sources · source guide**: Helps beginners find trustworthy first-party AI sources and evaluate paid courses or creator pages against a checklist.
 
 ### When it helps / How it helps you
 

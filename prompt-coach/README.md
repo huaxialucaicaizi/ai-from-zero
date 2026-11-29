@@ -8,7 +8,7 @@
 
 ## 中文
 
-****prompt-coach · 提问教练****：教你把需求说清楚：最多追问 3 个问题，写出可复制提示词，并逐块说明为什么这样写。
+**prompt-coach · 提问教练**：教你把需求说清楚：最多追问 3 个问题，写出可复制提示词，并逐块说明为什么这样写。
 
 ### 使用场景 / 对你有什么帮助
 
@@ -70,7 +70,7 @@ zip -r prompt-coach.zip prompt-coach/
 
 ## English
 
-****prompt-coach · prompt coach****: Teaches you to ask clearly: at most three follow-up questions, a copy-ready prompt, and a short note on why each part is there.
+**prompt-coach · prompt coach**: Teaches you to ask clearly: at most three follow-up questions, a copy-ready prompt, and a short note on why each part is there.
 
 ### When it helps / How it helps you
 

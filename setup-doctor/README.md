@@ -8,7 +8,7 @@
 
 ## 中文
 
-****setup-doctor · 安装排障****：在 Mac 上安装或使用 AI 工具卡住时，先做只读自检，再按报错库用人话解释原因并给出官方修复步骤。
+**setup-doctor · 安装排障**：在 Mac 上安装或使用 AI 工具卡住时，先做只读自检，再按报错库用人话解释原因并给出官方修复步骤。
 
 ### 使用场景 / 对你有什么帮助
 
@@ -72,7 +72,7 @@ zip -r setup-doctor.zip setup-doctor/
 
 ## English
 
-****setup-doctor · setup doctor****: When AI tooling fails on Mac, it runs a read-only self-check, then matches an error library for a plain-language cause and official fix steps.
+**setup-doctor · setup doctor**: When AI tooling fails on Mac, it runs a read-only self-check, then matches an error library for a plain-language cause and official fix steps.
 
 ### When it helps / How it helps you
 

@@ -8,7 +8,7 @@
 
 ## 中文
 
-****skill-maker · 做自己的 skill****：把你反复使用的提示词打成可安装的 skill：起名、写 description、生成 SKILL.md，并说明怎么用 Claude 桌面版上传测试。
+**skill-maker · 做自己的 skill**：把你反复使用的提示词打成可安装的 skill：起名、写 description、生成 SKILL.md，并说明怎么用 Claude 桌面版上传测试。
 
 ### 使用场景 / 对你有什么帮助
 
@@ -69,7 +69,7 @@ zip -r skill-maker.zip skill-maker/
 
 ## English
 
-****skill-maker · skill maker****: Turns a reused prompt into an installable skill: name, description, SKILL.md, then Claude Desktop zip upload and a simple trigger test.
+**skill-maker · skill maker**: Turns a reused prompt into an installable skill: name, description, SKILL.md, then Claude Desktop zip upload and a simple trigger test.
 
 ### When it helps / How it helps you
 
