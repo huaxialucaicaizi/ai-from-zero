@@ -17,4 +17,12 @@
 | API Key | 调用 API 时的密钥，等同于密码 | Key 填错会看到 401 |
 | 插件 / 连接器 | 产品里扩展能力的附加模块（名称因产品而异） | 在聊天产品里打开「浏览」或「表格」类扩展 |
 
-出处（术语无单一标准定义页时，以各厂商文档为准；上表为人话解释，不替代官方定义）。
+延伸阅读（上表为人话解释，不替代官方定义；术语无单一标准页时以你所用产品文档为准）：
+
+- Token：[Understanding and counting tokens](https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens)（OpenAI）
+- 提示词：[Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering)（OpenAI）；[Prompt engineering overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)（Anthropic）
+- 幻觉：[Does ChatGPT tell the truth?](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth)（OpenAI）
+- Skill：[创建自定义 skill](https://claude.com/docs/skills/how-to)（Anthropic / Agent Skills）
+- MCP：[Model Context Protocol](https://modelcontextprotocol.io/)
+- API / API Key：[API Reference](https://developers.openai.com/api/reference)（OpenAI）
+- 多模态与模型能力：[Gemini API 文档](https://ai.google.dev/gemini-api/docs)（Google）
