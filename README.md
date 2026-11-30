@@ -4,8 +4,8 @@
 
 # AI From Zero · 零基础学 AI
 
-**零基础学 AI 的开源 skill 仓库：从知道该关注哪些博主、科技媒体和课程，到学会写提示词、让「安装医生」帮你排除安装 AI 产品的故障，再到做出第一个作品、把 AI 用进自己的工作、做出自己的 skill，一步步带你从 0 用起 AI。**<br>
-Learn AI from zero, step by step: find the right creators, tech media, and courses to follow, learn to write prompts, let the setup doctor fix problems installing AI products, build your first project, use AI in your own job, and make your own skill.
+**零基础学 AI 的开源 skill 仓库：从找到靠谱的官方一手信息源和课程避坑，到学会写提示词、让「安装医生」帮你排除安装 AI 产品的故障，再到做出第一个作品、把 AI 用进自己的工作、做出自己的 skill，一步步带你从 0 用起 AI。**<br>
+Learn AI from zero, step by step: find trustworthy official first-party sources and avoid bad courses, learn to write prompts, let the setup doctor fix problems installing AI products, build your first project, use AI in your own job, and make your own skill.
 
 [![CI](https://github.com/huaxialucaicaizi/ai-from-zero/actions/workflows/ci.yml/badge.svg)](https://github.com/huaxialucaicaizi/ai-from-zero/actions/workflows/ci.yml)
 [![Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](./LICENSE)
@@ -37,7 +37,7 @@ Learn AI from zero, step by step: find the right creators, tech media, and cours
 <a id="zh-intro"></a>
 ### 一句话介绍
 
-**零基础学 AI 的开源 skill 仓库：从知道该关注哪些博主、科技媒体和课程，到学会写提示词、让「安装医生」帮你排除安装 AI 产品的故障，再到做出第一个作品、把 AI 用进自己的工作、做出自己的 skill，一步步带你从 0 用起 AI。**
+**零基础学 AI 的开源 skill 仓库：从找到靠谱的官方一手信息源和课程避坑，到学会写提示词、让「安装医生」帮你排除安装 AI 产品的故障，再到做出第一个作品、把 AI 用进自己的工作、做出自己的 skill，一步步带你从 0 用起 AI。**
 
 特点：一个仓库里有 6 个 skill，面向中文工作场景，输出时讲清为什么，结果尽量可核对。不需要脚本的 skill 可以先复制单文件版，粘贴进任意 AI 对话。
 
@@ -65,14 +65,16 @@ Learn AI from zero, step by step: find the right creators, tech media, and cours
 <a id="zh-skills"></a>
 ### 六个 skill
 
-| skill | 完成度 | 对你有什么帮助 | 一句话 |
+| skill | 状态 | 对你有什么帮助 | 一句话 |
 | --- | --- | --- | --- |
-| [**ai-for-my-job · 岗位场景**](./ai-for-my-job/) | 完整 | 不知道 AI 能帮自己的工作做什么；覆盖 10 个高频岗位，帮你找到马上能用上的场景。 | 说出职业，拿到 3 个先试场景和可复制提示词 |
-| [**prompt-coach · 提问教练**](./prompt-coach/) | 完整 | 写周报、纪要、通知等时不知道怎么问；覆盖 20 个高频办公场景，教你把问题问清楚。 | 先对上场景，最多追问 3 问，写出提示词并逐块说明为什么 |
-| [**ai-sources · 信息源导航**](./ai-sources/) | 完整 | 信息太多不知道信谁，它帮你找到靠谱的一手消息，避开割韭菜的课。 | 官方一手源 + 课程避坑判断标准 |
-| [**setup-doctor · 安装排障**](./setup-doctor/) | 完整 | 装 AI 产品卡住了，它帮你查出原因、按官方方法修好。 | Mac 自检 + 报错库（含官方出处） |
-| [**first-build · 第一个作品**](./first-build/) | 完整 | 没写过代码也能做出第一个自己的小网页，建立信心。 | 一句话做可双击打开的单文件网页 |
-| [**skill-maker · 做自己的 skill**](./skill-maker/) | 完整 | 常用的提示词不用每次重写，打包成自己的 skill 反复用。 | 把常用提示词打成可安装的 skill |
+| [**ai-for-my-job · 岗位场景**](./ai-for-my-job/) | 🧪 可试用（未实测） | 不知道 AI 能帮自己的工作做什么；覆盖 10 个高频岗位，帮你找到马上能用上的场景。 | 说出职业，拿到 3 个先试场景和可复制提示词 |
+| [**prompt-coach · 提问教练**](./prompt-coach/) | 🧪 可试用（未实测） | 写周报、纪要、通知等时不知道怎么问；覆盖 20 个高频办公场景，教你把问题问清楚。 | 先对上场景，最多追问 3 问，写出提示词并逐块说明为什么 |
+| [**ai-sources · 信息源导航**](./ai-sources/) | 🧪 可试用（未实测） | 信息太多不知道信谁，它帮你找到靠谱的一手消息，避开割韭菜的课。 | 官方一手源 + 课程避坑判断标准 |
+| [**setup-doctor · 安装排障**](./setup-doctor/) | 🧪 可试用（未实测） | 装 AI 产品卡住了，它帮你查出原因、按官方方法修好。 | Mac 自检 + 报错库（含官方出处） |
+| [**first-build · 第一个作品**](./first-build/) | 🧪 可试用（未实测） | 没写过代码也能做出第一个自己的小网页，建立信心。 | 一句话做可双击打开的单文件网页 |
+| [**skill-maker · 做自己的 skill**](./skill-maker/) | 🧪 可试用（未实测） | 常用的提示词不用每次重写，打包成自己的 skill 反复用。 | 把常用提示词打成可安装的 skill |
+
+状态两档：**✅ 已实测** / **🧪 可试用（未实测）**。Claude 桌面版真机上传与触发尚未记录，故当前六个 skill 均为 🧪。
 
 每个 skill 交付结果时，都会用一两句话说明关键选择的理由。示例一律标明虚构示例。
 
@@ -242,7 +244,7 @@ ai-from-zero/
 <a id="en-intro"></a>
 ### In one sentence
 
-**Learn AI from zero, step by step: find the right creators, tech media, and courses to follow, learn to write prompts, let the setup doctor fix problems installing AI products, build your first project, use AI in your own job, and make your own skill.**
+**Learn AI from zero, step by step: find trustworthy official first-party sources and avoid bad courses, learn to write prompts, let the setup doctor fix problems installing AI products, build your first project, use AI in your own job, and make your own skill.**
 
 What you get: six skills in one repo, Chinese work scenarios, plain-language reasons for key choices, and results you can check. Skills that need no scripts can start as a single pasted Markdown file in any AI chat.
 
@@ -272,12 +274,12 @@ Office skills for decks, data, design, and video hang under “use at work” in
 
 | skill | Status | How it helps you | One line |
 | --- | --- | --- | --- |
-| [**ai-for-my-job · job scenarios**](./ai-for-my-job/) | complete | Not sure what AI can do for your job? Covers 10 high-frequency roles and finds scenarios you can use right away. | Name a role; get three first scenarios and copy-ready prompts |
-| [**prompt-coach · prompt coach**](./prompt-coach/) | complete | Stuck asking AI for weekly reports, notes, or notices? Covers 20 office scenes and teaches clear asks. | Match a scene first, ask at most three questions, write the prompt and explain each part |
-| [**ai-sources · source guide**](./ai-sources/) | complete | Too much noise to know whom to trust? It points you to reliable first-hand sources and helps you avoid overhyped courses. | First-party official sources plus a course red-flag checklist |
-| [**setup-doctor · setup doctor**](./setup-doctor/) | complete | Stuck installing an AI product? It finds the cause and fixes it the official way. | Mac self-check plus an error library with official sources |
-| [**first-build · first build**](./first-build/) | complete | Never coded? Build your first small web page anyway and gain confidence. | One sentence to a single-file page you can open locally |
-| [**skill-maker · skill maker**](./skill-maker/) | complete | Stop rewriting the same prompts; package them into your own reusable skill. | Turn a reused prompt into an installable skill |
+| [**ai-for-my-job · job scenarios**](./ai-for-my-job/) | 🧪 Trial-ready (not yet tested) | Not sure what AI can do for your job? Covers 10 high-frequency roles and finds scenarios you can use right away. | Name a role; get three first scenarios and copy-ready prompts |
+| [**prompt-coach · prompt coach**](./prompt-coach/) | 🧪 Trial-ready (not yet tested) | Stuck asking AI for weekly reports, notes, or notices? Covers 20 office scenes and teaches clear asks. | Match a scene first, ask at most three questions, write the prompt and explain each part |
+| [**ai-sources · source guide**](./ai-sources/) | 🧪 Trial-ready (not yet tested) | Too much noise to know whom to trust? It points you to reliable first-hand sources and helps you avoid overhyped courses. | First-party official sources plus a course red-flag checklist |
+| [**setup-doctor · setup doctor**](./setup-doctor/) | 🧪 Trial-ready (not yet tested) | Stuck installing an AI product? It finds the cause and fixes it the official way. | Mac self-check plus an error library with official sources |
+| [**first-build · first build**](./first-build/) | 🧪 Trial-ready (not yet tested) | Never coded? Build your first small web page anyway and gain confidence. | One sentence to a single-file page you can open locally |
+| [**skill-maker · skill maker**](./skill-maker/) | 🧪 Trial-ready (not yet tested) | Stop rewriting the same prompts; package them into your own reusable skill. | Turn a reused prompt into an installable skill |
 
 Every delivery includes a short reason for the key choice. Examples are marked as fictional examples.
 
@@ -385,7 +387,9 @@ ai-from-zero/
 ├── README.md
 ├── LICENSE                          # Apache-2.0
 ├── docs/learning-path.md
-├── dist/single-file/                # CI-built paste editions
+├── dist/
+│   ├── *.zip                        # uploadable skill zips (CI checks freshness)
+│   └── single-file/                 # CI-built paste editions
 ├── ai-sources/                      # each skill folder includes README.md
 ├── ai-for-my-job/
 ├── prompt-coach/
