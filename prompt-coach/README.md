@@ -250,6 +250,6 @@ Common AI terms live in `references/glossary.md` (token, model, prompt, context 
 
 ### Author
 
-**华夏路菜菜子 (huaxialucaicaizi)**: former AI product growth lead at major Chinese tech companies, now an AI founder.
+**华夏路菜菜子 (huaxialucaicaizi)**: Former AI product growth at a major tech company, now an AI founder.
 
 [↑ Back to top](#top)

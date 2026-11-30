@@ -412,7 +412,7 @@ See [`CONTRIBUTING.md`](./CONTRIBUTING.md). Use the [issue templates](./.github/
 <a id="en-author"></a>
 ### Author
 
-**华夏路菜菜子 (huaxialucaicaizi)**: former AI product growth lead at major Chinese tech companies, now an AI founder.
+**华夏路菜菜子 (huaxialucaicaizi)**: Former AI product growth at a major tech company, now an AI founder.
 
 - GitHub: [@huaxialucaicaizi](https://github.com/huaxialucaicaizi)
 
