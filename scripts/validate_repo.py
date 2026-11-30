@@ -18,8 +18,8 @@ SKILLS = [
     "first-build",
     "skill-maker",
 ]
-# Hard ban list for this repo (user-facing text must not mention these).
-BANNED = ["元宝", "CodeBuddy", "WorkBuddy", "花叔", ".codebuddy"]
+# Hard ban list for this repo. WorkBuddy / .codebuddy are supported install paths, not banned.
+BANNED = ["元宝", "CodeBuddy"]
 
 
 def fail(msg: str) -> None:
