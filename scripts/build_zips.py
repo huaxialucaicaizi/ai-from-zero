@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Build dist/<skill>.zip for each skill. Zip top level is <name>/SKILL.md."""
+"""Build dist/<skill>.zip for each skill. Zip top level is <name>/SKILL.md.
+
+Archives are deterministic: fixed timestamps and sorted members, so CI --check
+matches across machines regardless of file mtimes.
+"""
 
 from __future__ import annotations
 
 import argparse
 import hashlib
-import sys
+import io
 import zipfile
 from pathlib import Path
 
@@ -20,6 +24,8 @@ SKILLS = [
 ]
 DIST = ROOT / "dist"
 SKIP_NAMES = {".DS_Store", "Thumbs.db"}
+# ZIP local-header date; fixed for reproducibility (1980-01-01 00:00:00).
+FIXED_DATE_TIME = (1980, 1, 1, 0, 0, 0)
 
 
 def iter_skill_files(skill_dir: Path) -> list[Path]:
@@ -29,68 +35,59 @@ def iter_skill_files(skill_dir: Path) -> list[Path]:
             continue
         if path.name in SKIP_NAMES:
             continue
-        if any(part.startswith(".") and part not in {".", ".."} for part in path.relative_to(skill_dir).parts[:-1]):
-            # keep agents/ etc.; skip hidden dirs only
-            if any(part.startswith(".") for part in path.relative_to(skill_dir).parts[:-1]):
-                pass
         files.append(path)
     return files
 
 
-def build_zip(name: str) -> Path:
+def build_zip_bytes(name: str) -> bytes:
     skill_dir = ROOT / name
     if not (skill_dir / "SKILL.md").exists():
         raise SystemExit(f"missing {skill_dir / 'SKILL.md'}")
-    DIST.mkdir(parents=True, exist_ok=True)
-    out = DIST / f"{name}.zip"
-    with zipfile.ZipFile(out, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w", compression=zipfile.ZIP_DEFLATED) as zf:
         for path in iter_skill_files(skill_dir):
-            arcname = Path(name) / path.relative_to(skill_dir)
-            zf.write(path, arcname.as_posix())
-    # Sanity: top-level entry must be name/SKILL.md
-    with zipfile.ZipFile(out, "r") as zf:
+            arcname = (Path(name) / path.relative_to(skill_dir)).as_posix()
+            data = path.read_bytes()
+            info = zipfile.ZipInfo(arcname, date_time=FIXED_DATE_TIME)
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            zf.writestr(info, data)
+    raw = buf.getvalue()
+    with zipfile.ZipFile(io.BytesIO(raw), "r") as zf:
         names = zf.namelist()
         if f"{name}/SKILL.md" not in names:
-            raise SystemExit(f"{out}: missing {name}/SKILL.md inside zip")
+            raise SystemExit(f"{name}.zip: missing {name}/SKILL.md inside zip")
         for n in names:
             if n.startswith("/") or n.startswith("..") or Path(n).parts[0] != name:
-                raise SystemExit(f"{out}: unexpected member {n!r}")
+                raise SystemExit(f"{name}.zip: unexpected member {n!r}")
+    return raw
+
+
+def build_zip(name: str) -> Path:
+    DIST.mkdir(parents=True, exist_ok=True)
+    out = DIST / f"{name}.zip"
+    out.write_bytes(build_zip_bytes(name))
     print(f"wrote {out.relative_to(ROOT)} ({out.stat().st_size} bytes)")
     return out
 
 
-def file_sha256(path: Path) -> str:
-    h = hashlib.sha256()
-    with path.open("rb") as f:
-        for chunk in iter(lambda: f.read(65536), b""):
-            h.update(chunk)
-    return h.hexdigest()
+def file_sha256(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
 
 
 def check_up_to_date() -> None:
-    """Rebuild into a temp dir and compare sha256 to committed dist/*.zip."""
-    import tempfile
-    import shutil
-
+    """Rebuild in memory and compare sha256 to committed dist/*.zip."""
     failures: list[str] = []
-    with tempfile.TemporaryDirectory(prefix="ai-from-zero-zips-") as tmp:
-        tmp_root = Path(tmp)
-        # temporarily point DIST by building into tmp via rewrite
-        for name in SKILLS:
-            skill_dir = ROOT / name
-            out = tmp_root / f"{name}.zip"
-            with zipfile.ZipFile(out, "w", compression=zipfile.ZIP_DEFLATED) as zf:
-                for path in iter_skill_files(skill_dir):
-                    arcname = Path(name) / path.relative_to(skill_dir)
-                    zf.write(path, arcname.as_posix())
-            committed = DIST / f"{name}.zip"
-            if not committed.exists():
-                failures.append(f"missing committed {committed.relative_to(ROOT)}")
-                continue
-            if file_sha256(out) != file_sha256(committed):
-                failures.append(
-                    f"{committed.relative_to(ROOT)} is stale; run: python3 scripts/build_zips.py"
-                )
+    for name in SKILLS:
+        fresh = build_zip_bytes(name)
+        committed = DIST / f"{name}.zip"
+        if not committed.exists():
+            failures.append(f"missing committed {committed.relative_to(ROOT)}")
+            continue
+        if file_sha256(fresh) != file_sha256(committed.read_bytes()):
+            failures.append(
+                f"{committed.relative_to(ROOT)} is stale; run: python3 scripts/build_zips.py"
+            )
     if failures:
         print("❌ zip freshness check failed:")
         for line in failures:
