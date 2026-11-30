@@ -2,7 +2,7 @@
 
 ---
 name: skill-maker
-description: "Use when someone wants to turn a prompt they reuse into an installable skill. Guides the name and description, generates SKILL.md, and explains how to install it in Claude Desktop (zip upload) or other agents and test that it triggers. Uses a weekly-report skill as the worked example. 想把常用提示词变成可安装 skill 时用。"
+description: "Use when turning a reused prompt into an installable skill: guide name/description, write SKILL.md, install (Claude Desktop zip or other agents), and test triggers. 把常用提示词做成可安装 skill 时用。"
 ---
 
 # skill-maker · 做自己的 skill

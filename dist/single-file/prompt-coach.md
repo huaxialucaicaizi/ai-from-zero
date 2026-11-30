@@ -2,7 +2,7 @@
 
 ---
 name: prompt-coach
-description: "Use for high-frequency office prompting: weekly/monthly reports, meeting notes, notices, email replies, campaign plans, training outlines, PPT outlines, Excel formulas, data write-ups, social copy, product intros, customer replies, interview questions, performance reviews, contract plain-language reads, English email polish, or long-doc summaries—or when someone wants to improve a prompt, fix answers that miss the point, or understand an AI term. First match a scene in references/scenes.md, then ask at most three questions (goal, reader, format), write the prompt, annotate why, and end with a self-check. 写周报、纪要、通知、邮件、方案、培训、PPT、表格、数据说明、文案、话术、面试题、述职、合同白话、英文邮件润色、长文摘要等办公场景，或想改提示词、抱怨答非所问、问 AI 术语时用。"
+description: "Use when office asks to AI are vague (reports, notes, notices, email, plans) or a prompt misses the point. Match a scene, ask ≤3 questions, write a prompt with reasons. 办公场景不会提问或要改提示词时用。"
 ---
 
 # prompt-coach · 提问教练

@@ -72,10 +72,12 @@ def validate_skill(name: str) -> None:
         fail(f"{skill_md}: description must be a non-empty string")
     if not re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", name):
         fail(f"{name}: folder/name must be kebab-case")
+    # Claude Desktop / claude.ai custom skill upload limit is 200 characters.
+    # https://claude.com/docs/skills/how-to
+    if len(desc) > 200:
+        fail(f"{skill_md}: description length {len(desc)} exceeds Claude.ai limit 200")
     if len(desc) > 1024:
-        fail(f"{skill_md}: description length {len(desc)} exceeds 1024")
-    if len(desc) > 500:
-        warn(f"{skill_md}: description length {len(desc)} > 500 (recommended)")
+        fail(f"{skill_md}: description length {len(desc)} exceeds Agent Skills spec 1024")
 
     openai_yaml = skill_dir / "agents" / "openai.yaml"
     if not openai_yaml.exists():

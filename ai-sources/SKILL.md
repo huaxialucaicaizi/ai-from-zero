@@ -1,6 +1,6 @@
 ---
 name: ai-sources
-description: "Use when a beginner asks where to learn AI, which sources or courses to trust, or pastes a paid course or creator page to evaluate. Recommends official first-party sources by learning stage and scores pages against a checklist, marking anything unverifiable as unknown. 零基础学 AI 时推荐一手信息源与官方免费课，或按标准评估付费课/博主页面。"
+description: "Use when beginners ask where to learn AI, which sources or courses to trust, or paste a page to evaluate. Recommends official first-party sources by stage; marks unknowns. 零基础问学 AI 看什么、评课程/页面时用。"
 ---
 
 # ai-sources · 信息源导航 + 课程避坑

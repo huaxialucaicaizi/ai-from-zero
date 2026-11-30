@@ -1,6 +1,6 @@
 ---
 name: setup-doctor
-description: "Use on Mac when installing or running Claude Desktop, Claude Code, Codex, or DeepSeek Harness fails: command not found, skills not loading, API 400/401/403/429, zip skill not recognized, or an environment check. Runs a read-only self-check, then matches the error library for a plain-language cause and Mac fixes. Region and account limits cite official terms only. 在 Mac 上安装或使用上述工具报错、命令找不到、skill 不生效时用。"
+description: "Use on Mac when Claude Desktop/Code, Codex, or DeepSeek Harness fails to install or run: missing commands, skills, API errors. Read-only check + plain-language fixes. Mac 上装工具报错或环境自检时用。"
 ---
 
 # setup-doctor · 安装排障

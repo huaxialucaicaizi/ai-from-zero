@@ -1,6 +1,6 @@
 ---
 name: first-build
-description: "Use when a beginner wants to build a personal page, small tool, or simple game from one sentence. Builds a single HTML file step by step, explains each step, and ends by showing how to share it as a screenshot or link. 零基础想用一句话做出个人网页、小工具或小游戏时用。"
+description: "Use when a beginner wants a personal page, small tool, or simple game from one sentence. Builds one HTML file step by step and shows how to share via screenshot or link. 一句话做个人网页/小工具时用。"
 ---
 
 # first-build · 第一个作品
