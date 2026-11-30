@@ -27,7 +27,7 @@
 ### 它会怎么做
 
 1. 问清什么时候该触发。
-2. 起 kebab-case 的 `name`，写清触发场景的 `description`（不超过 1024 字符）。
+2. 起 kebab-case 的 `name`，写清触发场景的 `description`（Claude 桌面版 / claude.ai ≤ 200 字符；其他工具按规范 ≤ 1024；默认按 200）。自测前先做长度检查。
 3. 整理 SKILL.md；默认指导用 Claude 桌面版打 zip 上传；让你写 5 句该触发、5 句不该触发自测。
 
 ### 输出长什么样
@@ -94,7 +94,7 @@ After you turn the skill on, try prompts like:
 ### What it does
 
 1. Clarify when it should trigger.
-2. Pick a kebab-case `name` and a clear `description` (max 1024 characters).
+2. Pick a kebab-case `name` and a clear `description` (Claude Desktop / claude.ai ≤ 200 characters; other tools ≤ 1024 per the Agent Skills spec; default to 200). Check length before self-test.
 3. Draft SKILL.md; default install is Claude Desktop zip upload; have you write 5 should-trigger and 5 should-not prompts.
 
 ### What the output looks like
