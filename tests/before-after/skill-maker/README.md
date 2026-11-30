@@ -1,11 +1,15 @@
-# 前后对比 · skill-maker（虚构示例）
+# 前后对比 · skill-maker
 
-> 全部为虚构示例。Claude 桌面版实装：**待 Mac 实测**。
+> 由 Cursor cloud agent 生成，非 Claude 桌面版实测。日期：2026-11-30。下列对比均为 **虚构示例**。
 
-| # | 任务 | 不用 skill | 用 skill |
-| --- | --- | --- | --- |
-| 1 | AI 写周报 | 每次粘长提示词 | 打成 weekly-report-helper 上传 |
-| 2 | 会议纪要 | 同事各写各的 | 统一 name/description 可分享 |
-| 3 | 部门通知 | 漏约束 | description 写清触发场景 |
-| 4 | 客户回复话术 | 散落备忘录 | SKILL.md + 自测 5+5 |
-| 5 | 报销说明 | 口头教新人 | 可安装 skill 反复用 |
+按 `skill-maker/SKILL.md`、`references/spec-checklist.md`、`examples/weekly-report-skill/` 展示从不写 skill 到 name/description/SKILL 大纲的差别。
+
+| # | 文件 | 场景摘要 |
+| --- | --- | --- |
+| 1 | [01.md](./01.md) | 周报工作流 → weekly-report-helper 骨架 |
+| 2 | [02.md](./02.md) | 会议纪要 skill 与周报区分 |
+| 3 | [03.md](./03.md) | description 超 200 字 → 缩短 |
+| 4 | [04.md](./04.md) | zip 顶层结构错误 |
+| 5 | [05.md](./05.md) | 5+5 触发自测 |
+
+适配触发：**待 Mac 实测**。
