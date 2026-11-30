@@ -32,6 +32,10 @@
 
 | 工具 | 结果 |
 | --- | --- |
+| Claude 桌面版 | 待实测 |
 | Claude Code | 待 Mac 实测 |
 | Codex | 待 Mac 实测 |
+| WorkBuddy | 待实测 |
 | DeepSeek Harness | 待 Mac 实测 |
+
+截图占位目录：[`tests/screenshots/claude-desktop/`](../screenshots/claude-desktop/)（上传实测截图后放入对应 skill 子目录；当前为空，勿填编造结果）。
