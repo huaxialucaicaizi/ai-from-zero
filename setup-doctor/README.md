@@ -13,7 +13,7 @@
 ### 使用场景 / 对你有什么帮助
 
 - **解决什么问题**：装不上、命令找不到、skill 不生效、API 报 400/401/403/429、上传 zip 认不出来。
-- **适合谁**：在 Mac 上使用 Claude 桌面版、Claude Code、Codex、DeepSeek Harness 的人。
+- **适合谁**：在 Mac 上使用 Claude 桌面版、Claude Code、Codex、WorkBuddy、DeepSeek Harness 的人。
 - **不适合**：教绕过地区或账号限制；也不直接写业务文案或做网页。
 
 ### 怎么用
@@ -44,7 +44,7 @@
 2. 打开 Claude 桌面版或 claude.ai，进入 **Customize > Skills**，上传该 zip。
 3. 打开该 skill 的开关后再提问。
 
-其他工具（Claude Code、Codex、DeepSeek Harness）见仓库总 [`README.md` 安装章节](../README.md#zh-install)。
+其他工具（Claude Code、Codex、WorkBuddy、DeepSeek Harness）见仓库总 [`README.md` 安装章节](../README.md#zh-install)。
 
 不需要脚本时，也可复制总仓库 `dist/single-file/` 里对应的单文件版，粘贴进任意 AI 对话（若该 skill 有单文件版）。
 
@@ -81,7 +81,7 @@ zip -r setup-doctor.zip setup-doctor/
 ### When it helps / How it helps you
 
 - **Problem**: install failures, command not found, skills not triggering, API 400/401/403/429, zip skills not recognized.
-- **Who**: Mac users of Claude Desktop, Claude Code, Codex, or DeepSeek Harness.
+- **Who**: Mac users of Claude Desktop, Claude Code, Codex, WorkBuddy, or DeepSeek Harness.
 - **Not for**: bypassing region or account limits, or writing business copy / building pages.
 
 ### How to use it
@@ -112,7 +112,7 @@ Source: [Create custom skills](https://claude.com/docs/skills/how-to).
 2. In Claude Desktop or claude.ai, open **Customize > Skills** and upload the zip.
 3. Turn the skill on, then ask.
 
-For Claude Code, Codex, and DeepSeek Harness, see the root [`README.md` install section](../README.md#en-install).
+For Claude Code, Codex, WorkBuddy, and DeepSeek Harness, see the root [`README.md` install section](../README.md#en-install).
 
 If this skill has a single-file edition under `dist/single-file/`, you can also paste that Markdown into any AI chat.
 

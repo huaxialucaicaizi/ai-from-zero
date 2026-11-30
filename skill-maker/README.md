@@ -44,7 +44,7 @@
 2. 打开 Claude 桌面版或 claude.ai，进入 **Customize > Skills**，上传该 zip。
 3. 打开该 skill 的开关后再提问。
 
-其他工具（Claude Code、Codex、DeepSeek Harness）见仓库总 [`README.md` 安装章节](../README.md#zh-install)。
+其他工具（Claude Code、Codex、WorkBuddy、DeepSeek Harness）见仓库总 [`README.md` 安装章节](../README.md#zh-install)。
 
 不需要脚本时，也可复制总仓库 `dist/single-file/` 里对应的单文件版，粘贴进任意 AI 对话（若该 skill 有单文件版）。
 
@@ -111,7 +111,7 @@ Source: [Create custom skills](https://claude.com/docs/skills/how-to).
 2. In Claude Desktop or claude.ai, open **Customize > Skills** and upload the zip.
 3. Turn the skill on, then ask.
 
-For Claude Code, Codex, and DeepSeek Harness, see the root [`README.md` install section](../README.md#en-install).
+For Claude Code, Codex, WorkBuddy, and DeepSeek Harness, see the root [`README.md` install section](../README.md#en-install).
 
 If this skill has a single-file edition under `dist/single-file/`, you can also paste that Markdown into any AI chat.
 
