@@ -22,7 +22,7 @@ description: "Use when a beginner wants a personal page, small tool, or simple g
 1. 问清：想做什么、给谁看。
 2. 选模板：`templates/personal-page/`（个人网页）或 `templates/mini-tool/`（加班费计算器示例）。
 3. 生成或改写**单个 HTML 文件** → 用浏览器打开 → 按反馈每次只改一处，并说明改了什么。
-4. 分享：先截图；若要链接，按 `references/share.md` 与 GitHub Pages 官方文档操作（需 GitHub 账号）。国内访问是否稳定：**待核实**；完整流程 **待 Mac 实测**。
+4. 分享：先截图；若要链接，按 `references/share.md` 与 GitHub Pages 官方文档操作（需 GitHub 账号）。打不开就用截图分享；完整链接流程 **待 Mac 实测**。
 5. 讲理由：为什么选单文件（零基础可双击打开、依赖最少）。
 
 ## 依赖

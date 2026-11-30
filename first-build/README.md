@@ -28,7 +28,7 @@
 
 1. 问清想做什么、给谁看。
 2. 选 `templates/personal-page/` 或 `templates/mini-tool/`，生成或改写单个 HTML。
-3. 浏览器打开；按反馈每次只改一处并说明；最后按 `references/share.md` 截图或发布（链接流程 **待 Mac 实测**，国内访问 **待核实**）。
+3. 浏览器打开；按反馈每次只改一处并说明；最后按 `references/share.md` 截图或发布（链接流程 **待 Mac 实测**，打不开就用截图分享）。
 
 ### 输出长什么样
 
@@ -61,7 +61,7 @@ zip -r first-build.zip first-build/
 
 - 默认产出单个 HTML，不引入复杂工程。
 - 不修改公司或线上生产代码。
-- 分享链接依赖 GitHub 账号与官方 Pages 流程；国内访问稳定性 **待核实**。
+- 分享链接依赖 GitHub 账号与官方 Pages 流程；打不开就用截图分享。
 - 触发与完整分享实测：**待 Mac 实测**。
 
 ### 作者
