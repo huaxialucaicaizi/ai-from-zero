@@ -100,7 +100,7 @@ After you turn the skill on, try prompts like:
 
 ### What the output looks like
 
-Illustrative shape only (real reproductions are **To be tested on Mac**):
+Fictional example (real reproductions are **To be tested on Mac**):
 
 The self-check prints pass/fail lines with plain reasons, e.g. Node too old for a named tool. If an error-library entry matches, you get a cause, Mac steps, and a source link. Region/account limits cite official terms only.
 
