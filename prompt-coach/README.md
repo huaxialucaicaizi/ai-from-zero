@@ -8,6 +8,26 @@
 
 ## 中文
 
+### 学习路径位置
+
+```mermaid
+flowchart LR
+  ai_sources["ai-sources\n知道看什么"]
+  prompt_coach["**prompt-coach**\n会提问"]:::current
+  setup_doctor["setup-doctor\n装上工具"]
+  first_build["first-build\n做出作品"]
+  ai_for_my_job["ai-for-my-job\n用进工作"]
+  skill_maker["skill-maker\n做自己的 skill"]
+  ai_sources --> prompt_coach
+  prompt_coach --> setup_doctor
+  setup_doctor --> first_build
+  first_build --> ai_for_my_job
+  ai_for_my_job --> skill_maker
+  classDef current fill:#fff3bf,stroke:#b08900,stroke-width:2px
+```
+
+（高亮为当前 skill。完整说明见仓库 [`docs/learning-path.md`](../docs/learning-path.md)。）
+
 **prompt-coach · 提问教练**：面向 20 个高频办公场景——写周报、纪要、通知、邮件、方案时不知道怎么跟 AI 提需求，它先对上场景，再最多追问 3 问，写出可复制提示词并说明为什么。
 
 ### 使用场景 / 对你有什么帮助
@@ -133,6 +153,26 @@ zip -r prompt-coach.zip prompt-coach/
 <a id="en"></a>
 
 ## English
+
+### Place on the learning path
+
+```mermaid
+flowchart LR
+  ai_sources["ai-sources\nwhat to read"]
+  prompt_coach["**prompt-coach**\nask clearly"]:::current
+  setup_doctor["setup-doctor\ninstall tools"]
+  first_build["first-build\nfirst build"]
+  ai_for_my_job["ai-for-my-job\nuse at work"]
+  skill_maker["skill-maker\nmake a skill"]
+  ai_sources --> prompt_coach
+  prompt_coach --> setup_doctor
+  setup_doctor --> first_build
+  first_build --> ai_for_my_job
+  ai_for_my_job --> skill_maker
+  classDef current fill:#fff3bf,stroke:#b08900,stroke-width:2px
+```
+
+(Highlighted node is this skill. See [`docs/learning-path.md`](../docs/learning-path.md).)
 
 **prompt-coach · prompt coach**: Built around 20 high-frequency office scenes—weekly reports, meeting notes, notices, email, plans—when you do not know how to ask AI. It matches a scene first, asks at most three questions, then writes a copy-ready prompt and explains why.
 

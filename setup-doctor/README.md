@@ -8,6 +8,26 @@
 
 ## 中文
 
+### 学习路径位置
+
+```mermaid
+flowchart LR
+  ai_sources["ai-sources\n知道看什么"]
+  prompt_coach["prompt-coach\n会提问"]
+  setup_doctor["**setup-doctor**\n装上工具"]:::current
+  first_build["first-build\n做出作品"]
+  ai_for_my_job["ai-for-my-job\n用进工作"]
+  skill_maker["skill-maker\n做自己的 skill"]
+  ai_sources --> prompt_coach
+  prompt_coach --> setup_doctor
+  setup_doctor --> first_build
+  first_build --> ai_for_my_job
+  ai_for_my_job --> skill_maker
+  classDef current fill:#fff3bf,stroke:#b08900,stroke-width:2px
+```
+
+（高亮为当前 skill。完整说明见仓库 [`docs/learning-path.md`](../docs/learning-path.md)。）
+
 **setup-doctor · 安装排障**：在 Mac 上安装或使用 AI 工具卡住时，先做只读自检，再按报错库用人话解释原因并给出官方修复步骤。
 
 ### 使用场景 / 对你有什么帮助
@@ -75,6 +95,26 @@ zip -r setup-doctor.zip setup-doctor/
 <a id="en"></a>
 
 ## English
+
+### Place on the learning path
+
+```mermaid
+flowchart LR
+  ai_sources["ai-sources\nwhat to read"]
+  prompt_coach["prompt-coach\nask clearly"]
+  setup_doctor["**setup-doctor**\ninstall tools"]:::current
+  first_build["first-build\nfirst build"]
+  ai_for_my_job["ai-for-my-job\nuse at work"]
+  skill_maker["skill-maker\nmake a skill"]
+  ai_sources --> prompt_coach
+  prompt_coach --> setup_doctor
+  setup_doctor --> first_build
+  first_build --> ai_for_my_job
+  ai_for_my_job --> skill_maker
+  classDef current fill:#fff3bf,stroke:#b08900,stroke-width:2px
+```
+
+(Highlighted node is this skill. See [`docs/learning-path.md`](../docs/learning-path.md).)
 
 **setup-doctor · setup doctor**: When AI tooling fails on Mac, it runs a read-only self-check, then matches an error library for a plain-language cause and official fix steps.
 

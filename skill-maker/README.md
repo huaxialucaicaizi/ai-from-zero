@@ -8,6 +8,26 @@
 
 ## 中文
 
+### 学习路径位置
+
+```mermaid
+flowchart LR
+  ai_sources["ai-sources\n知道看什么"]
+  prompt_coach["prompt-coach\n会提问"]
+  setup_doctor["setup-doctor\n装上工具"]
+  first_build["first-build\n做出作品"]
+  ai_for_my_job["ai-for-my-job\n用进工作"]
+  skill_maker["**skill-maker**\n做自己的 skill"]:::current
+  ai_sources --> prompt_coach
+  prompt_coach --> setup_doctor
+  setup_doctor --> first_build
+  first_build --> ai_for_my_job
+  ai_for_my_job --> skill_maker
+  classDef current fill:#fff3bf,stroke:#b08900,stroke-width:2px
+```
+
+（高亮为当前 skill。完整说明见仓库 [`docs/learning-path.md`](../docs/learning-path.md)。）
+
 **skill-maker · 做自己的 skill**：把你反复使用的提示词打成可安装的 skill：起名、写 description、生成 SKILL.md，并说明怎么用 Claude 桌面版上传测试。
 
 ### 使用场景 / 对你有什么帮助
@@ -74,6 +94,26 @@ zip -r skill-maker.zip skill-maker/
 <a id="en"></a>
 
 ## English
+
+### Place on the learning path
+
+```mermaid
+flowchart LR
+  ai_sources["ai-sources\nwhat to read"]
+  prompt_coach["prompt-coach\nask clearly"]
+  setup_doctor["setup-doctor\ninstall tools"]
+  first_build["first-build\nfirst build"]
+  ai_for_my_job["ai-for-my-job\nuse at work"]
+  skill_maker["**skill-maker**\nmake a skill"]:::current
+  ai_sources --> prompt_coach
+  prompt_coach --> setup_doctor
+  setup_doctor --> first_build
+  first_build --> ai_for_my_job
+  ai_for_my_job --> skill_maker
+  classDef current fill:#fff3bf,stroke:#b08900,stroke-width:2px
+```
+
+(Highlighted node is this skill. See [`docs/learning-path.md`](../docs/learning-path.md).)
 
 **skill-maker · skill maker**: Turns a reused prompt into an installable skill: name, description, SKILL.md, then Claude Desktop zip upload and a simple trigger test.
 

@@ -8,6 +8,26 @@
 
 ## 中文
 
+### 学习路径位置
+
+```mermaid
+flowchart LR
+  ai_sources["ai-sources\n知道看什么"]
+  prompt_coach["prompt-coach\n会提问"]
+  setup_doctor["setup-doctor\n装上工具"]
+  first_build["**first-build**\n做出作品"]:::current
+  ai_for_my_job["ai-for-my-job\n用进工作"]
+  skill_maker["skill-maker\n做自己的 skill"]
+  ai_sources --> prompt_coach
+  prompt_coach --> setup_doctor
+  setup_doctor --> first_build
+  first_build --> ai_for_my_job
+  ai_for_my_job --> skill_maker
+  classDef current fill:#fff3bf,stroke:#b08900,stroke-width:2px
+```
+
+（高亮为当前 skill。完整说明见仓库 [`docs/learning-path.md`](../docs/learning-path.md)。）
+
 **first-build · 第一个作品**：用一句话做出可双击打开的单文件网页（个人页或小工具），每一步讲清在做什么，最后教你截图或分享。
 
 ### 使用场景 / 对你有什么帮助
@@ -75,6 +95,26 @@ zip -r first-build.zip first-build/
 <a id="en"></a>
 
 ## English
+
+### Place on the learning path
+
+```mermaid
+flowchart LR
+  ai_sources["ai-sources\nwhat to read"]
+  prompt_coach["prompt-coach\nask clearly"]
+  setup_doctor["setup-doctor\ninstall tools"]
+  first_build["**first-build**\nfirst build"]:::current
+  ai_for_my_job["ai-for-my-job\nuse at work"]
+  skill_maker["skill-maker\nmake a skill"]
+  ai_sources --> prompt_coach
+  prompt_coach --> setup_doctor
+  setup_doctor --> first_build
+  first_build --> ai_for_my_job
+  ai_for_my_job --> skill_maker
+  classDef current fill:#fff3bf,stroke:#b08900,stroke-width:2px
+```
+
+(Highlighted node is this skill. See [`docs/learning-path.md`](../docs/learning-path.md).)
 
 **first-build · first build**: Build a single-file page you can open locally from one sentence (personal page or mini tool), explain each step, then share via screenshot or link.
 

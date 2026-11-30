@@ -8,6 +8,26 @@
 
 ## 中文
 
+### 学习路径位置
+
+```mermaid
+flowchart LR
+  ai_sources["ai-sources\n知道看什么"]
+  prompt_coach["prompt-coach\n会提问"]
+  setup_doctor["setup-doctor\n装上工具"]
+  first_build["first-build\n做出作品"]
+  ai_for_my_job["**ai-for-my-job**\n用进工作"]:::current
+  skill_maker["skill-maker\n做自己的 skill"]
+  ai_sources --> prompt_coach
+  prompt_coach --> setup_doctor
+  setup_doctor --> first_build
+  first_build --> ai_for_my_job
+  ai_for_my_job --> skill_maker
+  classDef current fill:#fff3bf,stroke:#b08900,stroke-width:2px
+```
+
+（高亮为当前 skill。完整说明见仓库 [`docs/learning-path.md`](../docs/learning-path.md)。）
+
 **ai-for-my-job · 岗位场景**：当你说出自己的职业时，帮你挑出 3 个最值得先试的 AI 场景，并附上可复制提示词；它不替你直接做完具体任务。
 
 ### 使用场景 / 对你有什么帮助
@@ -94,6 +114,26 @@ zip -r ai-for-my-job.zip ai-for-my-job/
 <a id="en"></a>
 
 ## English
+
+### Place on the learning path
+
+```mermaid
+flowchart LR
+  ai_sources["ai-sources\nwhat to read"]
+  prompt_coach["prompt-coach\nask clearly"]
+  setup_doctor["setup-doctor\ninstall tools"]
+  first_build["first-build\nfirst build"]
+  ai_for_my_job["**ai-for-my-job**\nuse at work"]:::current
+  skill_maker["skill-maker\nmake a skill"]
+  ai_sources --> prompt_coach
+  prompt_coach --> setup_doctor
+  setup_doctor --> first_build
+  first_build --> ai_for_my_job
+  ai_for_my_job --> skill_maker
+  classDef current fill:#fff3bf,stroke:#b08900,stroke-width:2px
+```
+
+(Highlighted node is this skill. See [`docs/learning-path.md`](../docs/learning-path.md).)
 
 **ai-for-my-job · job scenarios**: When you name your job, it picks three AI scenarios worth trying first, each with a copy-ready prompt. It does not perform the task for you.
 
