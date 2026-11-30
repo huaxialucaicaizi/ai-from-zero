@@ -103,17 +103,31 @@ python3 scripts/build_single_file.py
 
 出处：[创建自定义 skill](https://claude.com/docs/skills/how-to) · [Skills 总览](https://claude.com/docs/skills/overview)
 
-1. 进入某个 skill 目录的上一级，打包整个文件夹（zip 顶层必须是 `<name>/SKILL.md`，不要把文件直接打在压缩包根目录）：
+1. 下载仓库里已打好的 zip（顶层是 `<name>/SKILL.md`）：
 
-```bash
-zip -r ai-for-my-job.zip ai-for-my-job/
-```
+| skill | zip |
+| --- | --- |
+| **ai-sources · 信息源导航** | [`dist/ai-sources.zip`](./dist/ai-sources.zip) |
+| **ai-for-my-job · 岗位场景** | [`dist/ai-for-my-job.zip`](./dist/ai-for-my-job.zip) |
+| **prompt-coach · 提问教练** | [`dist/prompt-coach.zip`](./dist/prompt-coach.zip) |
+| **setup-doctor · 安装排障** | [`dist/setup-doctor.zip`](./dist/setup-doctor.zip) |
+| **first-build · 第一个作品** | [`dist/first-build.zip`](./dist/first-build.zip) |
+| **skill-maker · 做自己的 skill** | [`dist/skill-maker.zip`](./dist/skill-maker.zip) |
 
-2. 打开 Claude 桌面版或 claude.ai，进入 **Customize > Skills**，选择上传 skill。
-3. 上传后打开该 skill 的开关。
+2. 打开 Claude 桌面版或 claude.ai，进入 **Customize > Skills**，上传对应 zip。
+3. 打开该 skill 的开关。
 4. 用自然语言提问；也可输入 `/` 手动点选 skill。
 
 需要代码执行能力时，按官方说明在设置里打开相关能力（以官方页面为准）。
+
+#### 自己打包（可选）
+
+若你改过源文件，可在仓库根目录自行打包（zip 顶层必须是 `<name>/SKILL.md`），或跑：
+
+```bash
+python3 scripts/build_zips.py
+# 示例：zip -r ai-for-my-job.zip ai-for-my-job/
+```
 
 #### 其他工具（可选）
 
@@ -165,7 +179,9 @@ ai-from-zero/
 ├── README.md
 ├── LICENSE                          # Apache-2.0
 ├── docs/learning-path.md
-├── dist/single-file/                # CI 生成的单文件版
+├── dist/
+│   ├── *.zip                        # 六个 skill 的可上传 zip（CI 校验与源同步）
+│   └── single-file/                 # CI 生成的单文件版
 ├── ai-sources/                      # 含 README.md 说明页
 ├── ai-for-my-job/
 ├── prompt-coach/
@@ -291,17 +307,31 @@ python3 scripts/build_single_file.py
 
 Sources: [Create custom skills](https://claude.com/docs/skills/how-to) · [Skills overview](https://claude.com/docs/skills/overview)
 
-1. From the parent of a skill folder, zip the whole folder (the archive top level must be `<name>/SKILL.md`, not loose files at the zip root):
+1. Download a ready-made zip from this repo (top level is `<name>/SKILL.md`):
 
-```bash
-zip -r ai-for-my-job.zip ai-for-my-job/
-```
+| skill | zip |
+| --- | --- |
+| **ai-sources · source guide** | [`dist/ai-sources.zip`](./dist/ai-sources.zip) |
+| **ai-for-my-job · job scenarios** | [`dist/ai-for-my-job.zip`](./dist/ai-for-my-job.zip) |
+| **prompt-coach · prompt coach** | [`dist/prompt-coach.zip`](./dist/prompt-coach.zip) |
+| **setup-doctor · setup doctor** | [`dist/setup-doctor.zip`](./dist/setup-doctor.zip) |
+| **first-build · first build** | [`dist/first-build.zip`](./dist/first-build.zip) |
+| **skill-maker · skill maker** | [`dist/skill-maker.zip`](./dist/skill-maker.zip) |
 
-2. In Claude Desktop or claude.ai, open **Customize > Skills** and upload the skill.
+2. In Claude Desktop or claude.ai, open **Customize > Skills** and upload the zip.
 3. Turn the skill on.
 4. Ask in natural language, or type `/` to pick a skill.
 
 If code execution is required, turn it on in settings as the official docs describe.
+
+#### Pack it yourself (optional)
+
+If you edited the sources, zip from the repo root so the archive top level is `<name>/SKILL.md`, or run:
+
+```bash
+python3 scripts/build_zips.py
+# example: zip -r ai-for-my-job.zip ai-for-my-job/
+```
 
 #### Other tools (optional)
 

@@ -38,18 +38,24 @@
 
 ### 安装（默认 Claude 桌面版）
 
-1. 在本仓库根目录，把本文件夹打成 zip（顶层必须是 `first-build/SKILL.md`）：
+出处：[创建自定义 skill](https://claude.com/docs/skills/how-to)。
+
+1. 下载本仓库已打好的 zip：[`../dist/first-build.zip`](../dist/first-build.zip)（也可在 GitHub 打开该文件后点 Raw / Download）。
+2. 打开 Claude 桌面版或 claude.ai，进入 **Customize > Skills**，上传该 zip。
+3. 打开该 skill 的开关后再提问。
+
+其他工具（Claude Code、Codex、DeepSeek Harness）见仓库总 [`README.md` 安装章节](../README.md#zh-install)。
+
+不需要脚本时，也可复制总仓库 `dist/single-file/` 里对应的单文件版，粘贴进任意 AI 对话（若该 skill 有单文件版）。
+
+#### 自己打包（可选）
+
+若你改过源文件，可在仓库根目录自行打包（zip 顶层必须是 `first-build/SKILL.md`）：
 
 ```bash
 zip -r first-build.zip first-build/
 ```
 
-2. 打开 Claude 桌面版或 claude.ai，进入 **Customize > Skills**，上传该 zip。
-3. 打开该 skill 的开关后再提问。
-
-出处：[创建自定义 skill](https://claude.com/docs/skills/how-to)。其他工具（Claude Code、Codex、DeepSeek Harness）见仓库总 [`README.md` 安装章节](../README.md#zh-install)。
-
-不需要脚本时，也可复制总仓库 `dist/single-file/` 里对应的单文件版，粘贴进任意 AI 对话（若该 skill 有单文件版）。
 
 ### 限制与注意
 
@@ -100,18 +106,24 @@ The user wants a personal page to show friends they are learning AI. The skill a
 
 ### Install (Claude Desktop by default)
 
-1. From the repo root, zip this folder so the archive top level is `first-build/SKILL.md`:
+Source: [Create custom skills](https://claude.com/docs/skills/how-to).
+
+1. Download the ready-made zip: [`../dist/first-build.zip`](../dist/first-build.zip) (on GitHub, open the file and use Raw / Download).
+2. In Claude Desktop or claude.ai, open **Customize > Skills** and upload the zip.
+3. Turn the skill on, then ask.
+
+For Claude Code, Codex, and DeepSeek Harness, see the root [`README.md` install section](../README.md#en-install).
+
+If this skill has a single-file edition under `dist/single-file/`, you can also paste that Markdown into any AI chat.
+
+#### Pack it yourself (optional)
+
+If you edited the sources, zip from the repo root so the archive top level is `first-build/SKILL.md`:
 
 ```bash
 zip -r first-build.zip first-build/
 ```
 
-2. In Claude Desktop or claude.ai, open **Customize > Skills** and upload the zip.
-3. Turn the skill on, then ask.
-
-Source: [Create custom skills](https://claude.com/docs/skills/how-to). For Claude Code, Codex, and DeepSeek Harness, see the root [`README.md` install section](../README.md#en-install).
-
-If this skill has a single-file edition under `dist/single-file/`, you can also paste that Markdown into any AI chat.
 
 ### Limits and notes
 
