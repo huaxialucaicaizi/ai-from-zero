@@ -72,9 +72,9 @@ Learn AI from zero, step by step: find trustworthy official first-party sources 
 | [**ai-sources · 信息源导航**](./ai-sources/) | 🧪 已在 Claude 桌面版装上试用，逐句测试待补 | 信息太多不知道信谁，它帮你找到靠谱的一手消息，避开割韭菜的课。 | 官方一手源 + 课程避坑判断标准 |
 | [**setup-doctor · 安装排障**](./setup-doctor/) | 🧪 已在 Claude 桌面版装上试用，逐句测试待补 | 装 AI 产品卡住了，它帮你查出原因、按官方方法修好。 | Mac 自检 + 报错库（含官方出处） |
 | [**first-build · 第一个作品**](./first-build/) | 🧪 可试用（桌面版 zip 已能上传，功能待试） | 没写过代码也能做出第一个自己的小网页，建立信心。 | 一句话做可双击打开的单文件网页 |
-| [**skill-maker · 做自己的 skill**](./skill-maker/) | 🧪 已在 Claude 桌面版装上试用，逐句测试待补 | 常用的提示词不用每次重写，打包成自己的 skill 反复用。 | 把常用提示词打成可安装的 skill |
+| [**skill-maker · 做自己的 skill**](./skill-maker/) | 🧪 已在 Claude 桌面版装上，试用结果待补 | 常用的提示词不用每次重写，打包成自己的 skill 反复用。 | 把常用提示词打成可安装的 skill |
 
-状态两档：**✅ 已实测** / **🧪 可试用（未实测或逐句测试未补）**。Rui 已在 Claude 桌面版装上试用 ai-sources、ai-for-my-job、prompt-coach、setup-doctor、skill-maker（反馈可用，逐句结果待补）；first-build 待试。均不标 ✅。
+状态两档：**✅ 已实测** / **🧪 可试用（未实测或逐句测试未补）**。Rui 已在 Claude 桌面版装上试用 ai-sources、ai-for-my-job、prompt-coach、setup-doctor（反馈可用，逐句结果待补）；skill-maker 已在桌面版装上，试用结果待补；first-build 待试。均不标 ✅。
 
 每个 skill 交付结果时，都会用一两句话说明关键选择的理由。示例一律标明虚构示例。
 
@@ -281,9 +281,9 @@ Office skills for decks, data, design, and video hang under “use at work” in
 | [**ai-sources · source guide**](./ai-sources/) | 🧪 Installed on Claude Desktop for a trial; per-prompt tests pending | Too much noise to know whom to trust? It points you to reliable first-hand sources and helps you avoid overhyped courses. | First-party official sources plus a course red-flag checklist |
 | [**setup-doctor · setup doctor**](./setup-doctor/) | 🧪 Installed on Claude Desktop for a trial; per-prompt tests pending | Stuck installing an AI product? It finds the cause and fixes it the official way. | Mac self-check plus an error library with official sources |
 | [**first-build · first build**](./first-build/) | 🧪 Trial-ready (zip uploaded; feature trial pending) | Never coded? Build your first small web page anyway and gain confidence. | One sentence to a single-file page you can open locally |
-| [**skill-maker · skill maker**](./skill-maker/) | 🧪 Installed on Claude Desktop for a trial; per-prompt tests pending | Stop rewriting the same prompts; package them into your own reusable skill. | Turn a reused prompt into an installable skill |
+| [**skill-maker · skill maker**](./skill-maker/) | 🧪 Installed on Claude Desktop; trial results pending | Stop rewriting the same prompts; package them into your own reusable skill. | Turn a reused prompt into an installable skill |
 
-Two status tiers: **✅ Tested** / **🧪 Trial-ready (not fully tested)**. Rui tried ai-sources, ai-for-my-job, prompt-coach, setup-doctor, and skill-maker on Claude Desktop (usable feedback; per-prompt results pending). first-build not tried yet. None are ✅.
+Two status tiers: **✅ Tested** / **🧪 Trial-ready (not fully tested)**. Rui tried ai-sources, ai-for-my-job, prompt-coach, and setup-doctor on Claude Desktop (usable feedback; per-prompt results pending). skill-maker is installed on Desktop; trial results pending. first-build not tried yet. None are ✅.
 
 Every delivery includes a short reason for the key choice. Examples are marked as fictional examples.
 
