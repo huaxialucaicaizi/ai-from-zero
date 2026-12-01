@@ -2,12 +2,12 @@
 
 ---
 name: skill-maker
-description: "Use when someone wants to turn a prompt they reuse into an installable skill. Guides the name and description, generates SKILL.md, and explains how to install it in common agents and test that it triggers. Uses a weekly-report skill as the worked example. 想把常用提示词变成可安装 skill 时用。v0.1 骨架。"---
+description: "Use when turning a reused prompt into an installable skill: guide name/description, write SKILL.md, install (Claude Desktop zip or other agents), and test triggers. 把常用提示词做成可安装 skill 时用。"
+---
 
-# skill-maker · 做自己的 skill（v0.1 骨架）
+# skill-maker · 做自己的 skill
 
-学习路径位置：**做自己的 skill**。  
-状态：**v0.1 骨架**。
+学习路径位置：**做自己的 skill**。
 
 ## 何时使用
 
@@ -19,31 +19,38 @@ description: "Use when someone wants to turn a prompt they reuse into an install
 - 代写周报正文、排障「skill 不生效」（后者用 setup-doctor）
 - 上架到某商店的运营流程
 
-## 工作流（草稿）
+## 工作流
 
 1. 问清什么时候该触发。
-2. 起 `name`（kebab-case）→ 写 `description`（触发场景写清，≤1024 字符）。
+2. 起 `name`（小写加连字符）→ 写 `description`（触发场景写清）。**长度上限分开写**：上传 Claude 桌面版 / claude.ai 时 **不超过 200 字符**（[官方 how-to](https://claude.com/docs/skills/how-to)）；其他工具按 [Agent Skills 规范](https://agentskills.io/specification) **不超过 1024 字符**。默认按 200 写，才能走桌面版上传。
 3. 整理成 `SKILL.md` 正文。
-4. 说明安装到 Claude Code / Codex / WorkBuddy / DeepSeek Harness 的路径（见 `references/install-table.md`）。
-5. 让用户写 5 句该触发、5 句不该触发自测。
-6. 讲理由：为什么 description 要比正文更「会触发」。
+4. **默认安装（Claude 桌面版）**：把文件夹打成 zip（顶层是 `<name>/SKILL.md`），在侧边栏 Plugins（旧版叫 Customize）→ 上传 skill，并打开开关。详见 `references/install-table.md` 与 [官方 how-to](https://claude.com/docs/skills/how-to)。
+5. 可选：Claude Code / Codex / WorkBuddy / DeepSeek Harness 的目录或上传方式见同表。
+6. **自测前先做长度检查**：数一下 `description` 字符数；若要上传 Claude 桌面版 / claude.ai，必须 ≤ 200，否则先缩短再测。然后让用户写 5 句该触发、5 句不该触发。
+7. 讲理由：为什么 description 要比正文更「会触发」。
 
-规范要点见 `references/spec-checklist.md`。示例：`examples/weekly-report-skill/`（虚构示例）。
+规范要点见 `references/spec-checklist.md`。示例：`examples/weekly-report-skill/SKILL.example.md`（虚构示例；故意不用 `SKILL.md` 文件名，避免 zip 里出现两个）。
 
 ---
 
 <!-- reference: references/install-table.md -->
 
-# 四个工具安装路径摘要（与仓库 README 一致）
+# 安装路径摘要（与仓库 README 一致）
 
-| 工具 | skill 放哪（Mac） | 说明 |
+默认推荐：**Claude 桌面版 / claude.ai** 上传 zip。其他工具可选。
+
+| 工具 | 怎么装 skill | 说明与出处 |
 | --- | --- | --- |
-| Claude Code | 个人 `~/.claude/skills/<name>/SKILL.md`；项目 `.claude/skills/<name>/SKILL.md` | [Skills 文档](https://code.claude.com/docs/en/skills) |
-| Codex | 用户 `$HOME/.agents/skills`；仓库 `.agents/skills` | [Build skills](https://learn.chatgpt.com/docs/build-skills) |
-| WorkBuddy | 项目级：工作区 `.codebuddy/skills/<name>/` | 官方已写明项目级路径；用户级精确路径 **待核实**，确认前 README 不写死 |
-| DeepSeek Harness | 项目 `<git-root>/.dsh/skills/` 或 `.agents/skills/`；用户 `~/.dsh/skills/` 或 `~/.agents/skills/` | 不递归深嵌套；[skills 子系统](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/skills.md) |
+| Claude 桌面版 / claude.ai（默认） | 下载仓库 `dist/<name>.zip`（或自行打包，zip 顶层必须是 `<name>/SKILL.md`），在侧边栏 **Plugins**（旧版叫 Customize）→ 上传 skill，并打开开关 | [创建自定义 skill](https://claude.com/docs/skills/how-to) · [Skills 总览](https://claude.com/docs/skills/overview) |
+| Claude Code | 个人：`~/.claude/skills/<name>/SKILL.md`；项目：`.claude/skills/<name>/SKILL.md` | [Skills 文档](https://code.claude.com/docs/en/skills) |
+| Codex | 用户：`$HOME/.agents/skills`；仓库：`.agents/skills` | [Build skills](https://learn.chatgpt.com/docs/build-skills) |
+| WorkBuddy | 项目级：工作区 `.codebuddy/skills/<name>/`（含 `SKILL.md`）。用户级目录：**未知**（官方写「用户配置目录」，具体路径以当前文档为准）。也可上传本地技能包或从技能市场安装 | [Mac 安装](https://www.workbuddy.ai/docs/zh/workbuddy/From-Beginner-to-Expert-Guide/Installation-Mac-Guide) · [技能](https://www.workbuddy.ai/docs/zh/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills) · [技能市场 / 开关](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market) · [IDE Skills](https://www.workbuddy.ai/docs/ide/Features/Skills) |
+| DeepSeek Harness | 项目：`<git-root>/.dsh/skills/` 或 `.agents/skills/`；用户：`~/.dsh/skills/` 或 `~/.agents/skills/` | 不递归深嵌套；[skills 子系统](https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/master/docs/subsystems/skills.md) |
 
 无脚本 skill 也可粘贴 CI 生成的 `dist/single-file/<skill>.md`。
+
+
+侧边栏「Customize」改名为「Plugins」见官方帮助中心：[Manage plugins, skills, and connectors from one Plugins page](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)。创建/上传 zip 步骤见 [Create custom skills](https://claude.com/docs/skills/how-to)（文中仍可能写 Customize，或以 Plugins 为准）。Plugins 页上具体上传按钮文案以当前界面为准；未在官方写死的子按钮名标「未知」。
 
 ---
 
@@ -54,7 +61,7 @@ description: "Use when someone wants to turn a prompt they reuse into an install
 以官方规范为准：[Agent Skills specification](https://agentskills.io/specification)
 
 - `name`：小写 + 连字符，并与文件夹同名
-- `description`：写清何时用；建议简洁；规范上限 **1024** 字符（过长可能影响列表展示）
+- `description`：写清何时用；建议简洁。**上限分开**：**Claude 桌面版 / claude.ai 上传 ≤ 200 字符**（[how-to](https://claude.com/docs/skills/how-to)）；其他工具按 Agent Skills 规范 **≤ 1024 字符**（[specification](https://agentskills.io/specification)）。默认按 200 写。自测前先数字符。
 - 需要时提供 `agents/openai.yaml`（Codex 展示：display_name、short_description、default_prompt）
 
 本仓库 CI 会检查上述字段。

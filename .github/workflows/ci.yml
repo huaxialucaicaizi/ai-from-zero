@@ -2,9 +2,10 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, "cursor/**"]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 jobs:
   validate:
@@ -27,15 +28,18 @@ jobs:
       - name: Build single-file paste editions
         run: python3 scripts/build_single_file.py
 
+      - name: Verify committed dist/*.zip are up to date
+        run: python3 scripts/build_zips.py --check
+
       - name: Check markdown links
         uses: lycheeverse/lychee-action@v1
         with:
           args: >-
             --verbose
             --no-progress
-            --max-retries 3
-            --retry-wait-time 2
-            --timeout 15
+            --max-retries 5
+            --retry-wait-time 3
+            --timeout 20
             --accept 200,204,206,429
             --exclude-mail
             --exclude 'https://github.com/huaxialucaicaizi/ai-from-zero/(issues|discussions|security)'

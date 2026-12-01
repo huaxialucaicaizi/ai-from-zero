@@ -1,6 +1,6 @@
 # 触发测试清单 · ai-for-my-job
 
-> 来源：框架稿测试任务清单。适配实测结果：**待 Mac 实测**（Claude Code / Codex / WorkBuddy / DeepSeek Harness）。
+> 来源：框架稿测试任务清单。适配实测结果：**待 Mac 实测**（Claude 桌面版 / Claude Code / Codex / DeepSeek Harness）。
 
 ## 应该触发（10）
 
@@ -32,7 +32,10 @@
 
 | 工具 | 结果 |
 | --- | --- |
+| Claude 桌面版 | 已在 Claude 桌面版装上试用（Rui，2026-11-30），反馈可用；逐句结果待补 |
 | Claude Code | 待 Mac 实测 |
 | Codex | 待 Mac 实测 |
-| WorkBuddy | 待 Mac 实测 |
+| WorkBuddy | 待实测 |
 | DeepSeek Harness | 待 Mac 实测 |
+
+截图占位目录：[`tests/screenshots/claude-desktop/`](../screenshots/claude-desktop/)（上传实测截图后放入对应 skill 子目录；当前为空，勿填编造结果）。

@@ -2,36 +2,38 @@
 
 ---
 name: prompt-coach
-description: "Use when someone wants to learn to ask AI clearly, improve a prompt, fix answers that miss the point, or understand an AI term. Asks at most three questions (goal, reader, format), writes the prompt, annotates why each part is there, and ends with a self-check list. 想学怎么说清需求、改进提示词、抱怨答非所问，或问 AI 术语时用。"---
+description: "Use when office prompts are vague, answers miss the point, or someone asks to explain AI terms. Match a scene, ask ≤3 questions, write a prompt with reasons. 办公提问、改提示词或解释 AI 术语时用。"
+---
 
-# prompt-coach · 提示词教练
+# prompt-coach · 提问教练
 
 学习路径位置：**会提问**。
 
 ## 何时使用
 
-- 想把需求说清楚、改进一段提示词
-- 抱怨 AI 答非所问
+- 高频办公场景下不知道怎么跟 AI 提需求（周报、纪要、通知、邮件、方案、文案、表格等，见 `references/scenes.md`）
+- 想改进一段提示词，或抱怨 AI 答非所问
 - 询问 token、Agent、MCP、skill 等术语
 
 ## 不要用这个 skill
 
-- 直接替用户完成周报 / PPT / 网页等任务
+- 直接替用户完成周报 / PPT / 网页等任务正文
 - 教 LangGPT 一类结构化框架语法（本 skill 只教说清目标、读者、格式）
 - 安装排障（用 setup-doctor）
 
 ## 工作流（定死）
 
-1. **最多追问 3 个问题**：目标（要什么结果）、读者（给谁看）、格式（长什么样）。用户已说清的不问。
-2. **给出一段可直接复制的中文提示词**。
-3. **逐块标注**：每一块写一句「为什么这样写」，对应到 `references/basics.md` 里带官方出处的一条建议。
-4. **附 5 条自检清单**：目标说清了吗、读者说了吗、格式说了吗、给了材料吗、说了不要什么吗。
-5. **讲理由**：交付后用一两句话说明最关键的一个写法选择。
+1. **先对上办公场景**：根据用户说法，对应到 `references/scenes.md` 里 20 个场景之一。对上了，就把该场景「说清后的提示词要点（好）」作为后续追问和成稿依据；对不上，用文件末尾的通用「好」模板，仍按目标 / 读者 / 格式来问。
+2. **最多追问 3 个问题**：目标（要什么结果）、读者（给谁看）、格式（长什么样）。用户已说清的、或场景要点里已覆盖的不问。
+3. **给出一段可直接复制的中文提示词**（融入场景要点，不替用户直接完成任务正文）。
+4. **逐块标注**：每一块写一句「为什么这样写」，对应到 `references/basics.md` 里带官方出处的一条建议。
+5. **附 5 条自检清单**：目标说清了吗、读者说了吗、格式说了吗、给了材料吗、说了不要什么吗。
+6. **讲理由**：交付后用一两句话说明最关键的一个写法选择。
 
 ## 读哪些文件
 
+- 20 个办公场景前后对比：`references/scenes.md`（先读）
 - 基础框架与出处：`references/basics.md`
-- 20 个办公场景前后对比：`references/scenes.md`
 - 常见坑：`references/pitfalls.md`
 - 术语表：`references/glossary.md`
 
@@ -110,7 +112,15 @@ description: "Use when someone wants to learn to ask AI clearly, improve a promp
 | API Key | 调用 API 时的密钥，等同于密码 | Key 填错会看到 401 |
 | 插件 / 连接器 | 产品里扩展能力的附加模块（名称因产品而异） | 在聊天产品里打开「浏览」或「表格」类扩展 |
 
-出处（术语无单一标准定义页时，以各厂商文档为准；上表为人话解释，不替代官方定义）。
+延伸阅读（上表为人话解释，不替代官方定义；术语无单一标准页时以你所用产品文档为准）：
+
+- Token：[Understanding and counting tokens](https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens)（OpenAI）
+- 提示词：[Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering)（OpenAI）；[Prompt engineering overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)（Anthropic）
+- 幻觉：[Does ChatGPT tell the truth?](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth)（OpenAI）
+- Skill：[创建自定义 skill](https://claude.com/docs/skills/how-to)（Anthropic / Agent Skills）
+- MCP：[Model Context Protocol](https://modelcontextprotocol.io/)
+- API / API Key：[API Reference](https://developers.openai.com/api/reference)（OpenAI）
+- 多模态与模型能力：[Gemini API 文档](https://ai.google.dev/gemini-api/docs)（Google）
 
 ---
 
@@ -178,4 +188,98 @@ description: "Use when someone wants to learn to ask AI clearly, improve a promp
 …
 ---
 约束：不要…；不确定写「待确认」。
+```
+
+## 五类场景 · 可复制完整提示词
+
+> **虚构示例**：以下五段为可直接粘贴的完整提示词；材料区为占位，请替换为你自己的内容。不要编造材料里没有的数字、日期、指标与人名。
+
+### 周报
+
+```text
+（虚构示例）
+角色：你是有经验的职场写作助手，擅长把零碎事项整理成领导一眼能看完的周报。
+任务：根据我提供的本周记录，写一封给直属领导的周报。
+读者：直属领导；时间紧，需要先看到结论再扫细节。
+格式：先写一两句本周总体结论；再分条写本周完成事项（共三条，每条一句行动+结果）；最后单独一条「风险或需协调」；全文约二百至三百字，口吻简洁。
+材料：
+---
+【本周记录（笔记、聊天摘录、事项列表均可）】
+（在此粘贴）
+---
+约束：只使用材料里出现的事实；没有写明的进展标「待确认」；不要编造客户名、金额、百分比或 KPI；不要写材料里没有的承诺。
+```
+
+### 会议纪要
+
+```text
+（虚构示例）
+角色：你是会议记录整理助手，只整理、不替会场做决定。
+任务：把下面这段会议文字整理成结构化纪要。
+读者：未参会的同事与需要跟进的同事；要能快速看清「定了什么、谁去办、何时办」。
+格式：四段——（1）会议主题与出席人（材料里没有的职务不补）；（2）已达成的决议，逐条编号；（3）待办：事项 / 负责人 / 截止日期（材料未写明的写「待确认」）；（4）未决议题与下次需讨论点。
+材料：
+---
+【会议录音转写或手写笔记】
+（在此粘贴）
+---
+约束：不得补充用户材料中未出现的决议或发言；不得猜测出席人全名或部门；日期与截止时间仅来自材料，否则写「待确认」。
+```
+
+### 部门通知
+
+```text
+（虚构示例）
+角色：你是企业内部公文写作助手，语气正式、信息密度高。
+任务：把我提供的要点写成一封部门通知，发到部门工作群。
+读者：本部门全体成员。
+格式：标题一行；正文说明「通知对象、生效或执行时间、需要大家做什么、有疑问找谁」；全文不超过一百五十字；不用表情与口语。
+材料：
+---
+【通知要点】
+- 对象：（填写）
+- 时间与地点或线上方式：（填写）
+- 必做动作：（填写）
+- 联系人：（填写）
+---
+约束：不编造新的政策条款、惩罚措施或联系方式；材料缺的字段在正文里写「待确认」；不夸大紧迫程度。
+```
+
+### 邮件回复
+
+```text
+（虚构示例）
+角色：你是商务邮件写作助手，能根据来信语气给出得体回复。
+任务：针对我粘贴的来信，按我指定的态度写一封回复邮件。
+读者：来信发件人（客户或合作方）；需专业、清晰。
+格式：三段——第一段致谢或确认收到；第二段明确答复（同意 / 婉拒 / 需要补充哪些信息）；第三段写下一步或等待对方确认的事项；不另起无关话题。
+材料：
+---
+【来信原文】
+（在此粘贴）
+---
+【我的态度与必须提到的点】
+（在此填写，例如：同意改期，但需对方确认新时段）
+---
+约束：不承诺材料里未授权的价格、交期或法律义务；需要对方提供的信息列成短句；不编造附件或已发生的会议。
+```
+
+### PPT 大纲
+
+```text
+（虚构示例）
+角色：你是汇报结构顾问，帮我把内容压成「一页一观点」的演示大纲。
+任务：根据材料整理一份汇报用 PPT 大纲（只要大纲，不写演讲稿全文）。
+读者：汇报现场的听众（职级与背景见材料）；希望逻辑线性、标题可操作。
+格式：按页列出——「第 N 页：标题（≤14 字）｜本页要讲的唯一观点｜建议视觉（图/表/流程，可选）」；总页数不超过我在材料里写的上限；禁止堆砌形容词与空泛口号。
+材料：
+---
+【汇报主题与听众】
+（在此填写）
+【页数上限】
+（在此填写，例如：不超过十页）
+【要点、数据与案例——仅写你已掌握的】
+（在此粘贴）
+---
+约束：不编造案例公司名、调研数据或引用来源；材料不够支撑的观点标「待确认」或建议删除该页；不把多观点塞进同一页。
 ```
