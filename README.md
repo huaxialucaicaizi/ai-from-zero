@@ -116,6 +116,8 @@ python3 scripts/build_single_file.py
 | **first-build · 第一个作品** | [`dist/first-build.zip`](./dist/first-build.zip) |
 | **skill-maker · 做自己的 skill** | [`dist/skill-maker.zip`](./dist/skill-maker.zip) |
 
+点开上表某个 zip 链接后，再点页面右上角的**下载按钮**（GitHub 当前界面常见文案为 Download raw file；若按钮文案不同，以页面实际为准）。
+
 2. 打开 Claude 桌面版或 claude.ai，进入侧边栏 **Plugins**（旧版叫 Customize）→ 上传 skill。
 3. 打开该 skill 的开关。
 4. 用自然语言提问；也可输入 `/` 手动点选 skill。
@@ -320,6 +322,8 @@ Sources: [Create custom skills](https://claude.com/docs/skills/how-to) · [Skill
 | **setup-doctor · setup doctor** | [`dist/setup-doctor.zip`](./dist/setup-doctor.zip) |
 | **first-build · first build** | [`dist/first-build.zip`](./dist/first-build.zip) |
 | **skill-maker · skill maker** | [`dist/skill-maker.zip`](./dist/skill-maker.zip) |
+
+After opening a zip link above, use the **Download** button at the top right of the page (GitHub often labels it Download raw file; if the label differs, follow the page).
 
 2. In Claude Desktop or claude.ai, open sidebar **Plugins** (formerly Customize) → upload skill.
 3. Turn the skill on.

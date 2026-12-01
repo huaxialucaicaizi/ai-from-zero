@@ -60,7 +60,7 @@ flowchart LR
 
 出处：[创建自定义 skill](https://claude.com/docs/skills/how-to)。
 
-1. 下载本仓库已打好的 zip：[`../dist/ai-sources.zip`](../dist/ai-sources.zip)（也可在 GitHub 打开该文件后点 Raw / Download）。
+1. 下载本仓库已打好的 zip：[`../dist/ai-sources.zip`](../dist/ai-sources.zip)。点开链接后，再点页面右上角的**下载按钮**（GitHub 当前界面常见文案为 Download raw file；若不同，以页面实际为准）。
 2. 打开 Claude 桌面版或 claude.ai，进入侧边栏 **Plugins**（旧版叫 Customize）→ 上传 skill。
 3. 打开该 skill 的开关后再提问。
 
@@ -148,7 +148,7 @@ A pasted “¥999 AI get-rich camp” page with fear marketing and income promis
 
 Source: [Create custom skills](https://claude.com/docs/skills/how-to).
 
-1. Download the ready-made zip: [`../dist/ai-sources.zip`](../dist/ai-sources.zip) (on GitHub, open the file and use Raw / Download).
+1. Download the ready-made zip: [`../dist/ai-sources.zip`](../dist/ai-sources.zip). After opening the link, use the **Download** button at the top right (GitHub often labels it Download raw file; if the label differs, follow the page).
 2. In Claude Desktop or claude.ai, open sidebar **Plugins** (formerly Customize) → upload skill.
 3. Turn the skill on, then ask.
 
