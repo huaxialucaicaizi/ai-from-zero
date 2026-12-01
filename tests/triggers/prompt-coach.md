@@ -32,7 +32,7 @@
 
 | 工具 | 结果 |
 | --- | --- |
-| Claude 桌面版 | 已在 Claude 桌面版装上试用（Rui，2026-11-30），反馈可用；逐句 10+10 结果待补 |
+| Claude 桌面版 | 已在 Claude 桌面版装上试用（Rui，2026-11-30），反馈可用；逐句结果待补 |
 | Claude Code | 待 Mac 实测 |
 | Codex | 待 Mac 实测 |
 | WorkBuddy | 待实测 |
