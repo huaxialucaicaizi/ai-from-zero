@@ -1,6 +1,6 @@
 ---
 name: prompt-coach
-description: "Use when office asks to AI are vague (reports, notes, notices, email, plans) or a prompt misses the point. Match a scene, ask ≤3 questions, write a prompt with reasons. 办公场景不会提问或要改提示词时用。"
+description: "Use when office prompts are vague, answers miss the point, or someone asks to explain AI terms. Match a scene, ask ≤3 questions, write a prompt with reasons. 办公提问、改提示词或解释 AI 术语时用。"
 ---
 
 # prompt-coach · 提问教练
