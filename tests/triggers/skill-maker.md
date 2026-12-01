@@ -32,7 +32,7 @@
 
 | 工具 | 结果 |
 | --- | --- |
-| Claude 桌面版 | 待实测 |
+| Claude 桌面版 | 待修复后重新上传（曾因包内两个 SKILL.md 失败；本轮已改名示例） |
 | Claude Code | 待 Mac 实测 |
 | Codex | 待 Mac 实测 |
 | WorkBuddy | 待实测 |

@@ -32,7 +32,7 @@
 
 | 工具 | 结果 |
 | --- | --- |
-| Claude 桌面版 | 待实测 |
+| Claude 桌面版 | 待试（zip 已能上传；试用未做） |
 | Claude Code | 待 Mac 实测 |
 | Codex | 待 Mac 实测 |
 | WorkBuddy | 待实测 |

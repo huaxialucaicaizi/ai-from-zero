@@ -67,14 +67,14 @@ Learn AI from zero, step by step: find trustworthy official first-party sources 
 
 | skill | 状态 | 对你有什么帮助 | 一句话 |
 | --- | --- | --- | --- |
-| [**ai-for-my-job · 岗位场景**](./ai-for-my-job/) | 🧪 可试用（未实测） | 不知道 AI 能帮自己的工作做什么；覆盖 10 个高频岗位，帮你找到马上能用上的场景。 | 说出职业，拿到 3 个先试场景和可复制提示词 |
-| [**prompt-coach · 提问教练**](./prompt-coach/) | 🧪 可试用（未实测） | 写周报、纪要、通知等时不知道怎么问；覆盖 20 个高频办公场景，教你把问题问清楚。 | 先对上场景，最多追问 3 问，写出提示词并逐块说明为什么 |
-| [**ai-sources · 信息源导航**](./ai-sources/) | 🧪 可试用（未实测） | 信息太多不知道信谁，它帮你找到靠谱的一手消息，避开割韭菜的课。 | 官方一手源 + 课程避坑判断标准 |
-| [**setup-doctor · 安装排障**](./setup-doctor/) | 🧪 可试用（未实测） | 装 AI 产品卡住了，它帮你查出原因、按官方方法修好。 | Mac 自检 + 报错库（含官方出处） |
-| [**first-build · 第一个作品**](./first-build/) | 🧪 可试用（未实测） | 没写过代码也能做出第一个自己的小网页，建立信心。 | 一句话做可双击打开的单文件网页 |
-| [**skill-maker · 做自己的 skill**](./skill-maker/) | 🧪 可试用（未实测） | 常用的提示词不用每次重写，打包成自己的 skill 反复用。 | 把常用提示词打成可安装的 skill |
+| [**ai-for-my-job · 岗位场景**](./ai-for-my-job/) | 🧪 已在 Claude 桌面版装上试用，逐句测试待补 | 不知道 AI 能帮自己的工作做什么；覆盖 10 个高频岗位，帮你找到马上能用上的场景。 | 说出职业，拿到 3 个先试场景和可复制提示词 |
+| [**prompt-coach · 提问教练**](./prompt-coach/) | 🧪 已在 Claude 桌面版装上试用，逐句测试待补 | 写周报、纪要、通知等时不知道怎么问；覆盖 20 个高频办公场景，教你把问题问清楚。 | 先对上场景，最多追问 3 问，写出提示词并逐块说明为什么 |
+| [**ai-sources · 信息源导航**](./ai-sources/) | 🧪 已在 Claude 桌面版装上试用，逐句测试待补 | 信息太多不知道信谁，它帮你找到靠谱的一手消息，避开割韭菜的课。 | 官方一手源 + 课程避坑判断标准 |
+| [**setup-doctor · 安装排障**](./setup-doctor/) | 🧪 已在 Claude 桌面版装上试用，逐句测试待补 | 装 AI 产品卡住了，它帮你查出原因、按官方方法修好。 | Mac 自检 + 报错库（含官方出处） |
+| [**first-build · 第一个作品**](./first-build/) | 🧪 可试用（桌面版 zip 已能上传，功能待试） | 没写过代码也能做出第一个自己的小网页，建立信心。 | 一句话做可双击打开的单文件网页 |
+| [**skill-maker · 做自己的 skill**](./skill-maker/) | 🧪 可试用（桌面版上传曾失败，本轮已修，待重传） | 常用的提示词不用每次重写，打包成自己的 skill 反复用。 | 把常用提示词打成可安装的 skill |
 
-状态两档：**✅ 已实测** / **🧪 可试用（未实测）**。Claude 桌面版真机上传与触发尚未记录，故当前六个 skill 均为 🧪。
+状态两档：**✅ 已实测** / **🧪 可试用（未实测或逐句测试未补）**。Rui 已在 Claude 桌面版装上试用 ai-sources、ai-for-my-job、prompt-coach、setup-doctor（反馈可用，逐句结果待补）；first-build 待试；skill-maker 曾上传失败，本轮已修、待重传。均不标 ✅。
 
 每个 skill 交付结果时，都会用一两句话说明关键选择的理由。示例一律标明虚构示例。
 
@@ -276,12 +276,12 @@ Office skills for decks, data, design, and video hang under “use at work” in
 
 | skill | Status | How it helps you | One line |
 | --- | --- | --- | --- |
-| [**ai-for-my-job · job scenarios**](./ai-for-my-job/) | 🧪 Trial-ready (not yet tested) | Not sure what AI can do for your job? Covers 10 high-frequency roles and finds scenarios you can use right away. | Name a role; get three first scenarios and copy-ready prompts |
-| [**prompt-coach · prompt coach**](./prompt-coach/) | 🧪 Trial-ready (not yet tested) | Stuck asking AI for weekly reports, notes, or notices? Covers 20 office scenes and teaches clear asks. | Match a scene first, ask at most three questions, write the prompt and explain each part |
-| [**ai-sources · source guide**](./ai-sources/) | 🧪 Trial-ready (not yet tested) | Too much noise to know whom to trust? It points you to reliable first-hand sources and helps you avoid overhyped courses. | First-party official sources plus a course red-flag checklist |
-| [**setup-doctor · setup doctor**](./setup-doctor/) | 🧪 Trial-ready (not yet tested) | Stuck installing an AI product? It finds the cause and fixes it the official way. | Mac self-check plus an error library with official sources |
-| [**first-build · first build**](./first-build/) | 🧪 Trial-ready (not yet tested) | Never coded? Build your first small web page anyway and gain confidence. | One sentence to a single-file page you can open locally |
-| [**skill-maker · skill maker**](./skill-maker/) | 🧪 Trial-ready (not yet tested) | Stop rewriting the same prompts; package them into your own reusable skill. | Turn a reused prompt into an installable skill |
+| [**ai-for-my-job · job scenarios**](./ai-for-my-job/) | 🧪 Installed on Claude Desktop for a trial; per-prompt tests pending | Not sure what AI can do for your job? Covers 10 high-frequency roles and finds scenarios you can use right away. | Name a role; get three first scenarios and copy-ready prompts |
+| [**prompt-coach · prompt coach**](./prompt-coach/) | 🧪 Installed on Claude Desktop for a trial; per-prompt tests pending | Stuck asking AI for weekly reports, notes, or notices? Covers 20 office scenes and teaches clear asks. | Match a scene first, ask at most three questions, write the prompt and explain each part |
+| [**ai-sources · source guide**](./ai-sources/) | 🧪 Installed on Claude Desktop for a trial; per-prompt tests pending | Too much noise to know whom to trust? It points you to reliable first-hand sources and helps you avoid overhyped courses. | First-party official sources plus a course red-flag checklist |
+| [**setup-doctor · setup doctor**](./setup-doctor/) | 🧪 Installed on Claude Desktop for a trial; per-prompt tests pending | Stuck installing an AI product? It finds the cause and fixes it the official way. | Mac self-check plus an error library with official sources |
+| [**first-build · first build**](./first-build/) | 🧪 Trial-ready (zip uploaded; feature trial pending) | Never coded? Build your first small web page anyway and gain confidence. | One sentence to a single-file page you can open locally |
+| [**skill-maker · skill maker**](./skill-maker/) | 🧪 Trial-ready (upload failed earlier; fixed this round, re-upload pending) | Stop rewriting the same prompts; package them into your own reusable skill. | Turn a reused prompt into an installable skill |
 
 Every delivery includes a short reason for the key choice. Examples are marked as fictional examples.
 
