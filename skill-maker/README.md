@@ -54,7 +54,7 @@ flowchart LR
 
 以虚构示例说明（全部为虚构示例）：
 
-用户要把「写周报」提示词打包。会得到 name 如 `weekly-report-helper`、写清触发场景的 description、示例目录 `examples/weekly-report-skill/`，以及 zip 上传与自测步骤。详见 `examples/weekly-report-fictional.md`。
+用户要把「写周报」提示词打包。会得到 name 如 `weekly-report-helper`、写清触发场景的 description、示例 `examples/weekly-report-skill/SKILL.example.md`，以及 zip 上传与自测步骤。详见 `examples/weekly-report-fictional.md`。
 
 ### 安装（默认 Claude 桌面版）
 
@@ -141,7 +141,7 @@ After you turn the skill on, try prompts like:
 
 Fictional example only:
 
-The user packages a weekly-report prompt. You get a name like `weekly-report-helper`, a trigger-focused description, sample files under `examples/weekly-report-skill/`, plus zip upload and self-test steps. See `examples/weekly-report-fictional.md`.
+The user packages a weekly-report prompt. You get a name like `weekly-report-helper`, a trigger-focused description, sample file `examples/weekly-report-skill/SKILL.example.md`, plus zip upload and self-test steps. See `examples/weekly-report-fictional.md`.
 
 ### Install (Claude Desktop by default)
 

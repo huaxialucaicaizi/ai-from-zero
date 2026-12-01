@@ -6,6 +6,8 @@ description: Use when the user wants a weekly status update for their manager fr
 # weekly-report-helper（虚构示例）
 
 > 虚构示例：演示 skill-maker 的产出形态，不是真实业务 skill。
+>
+> 文件名故意写成 `SKILL.example.md`，避免打进 `skill-maker.zip` 时出现第二个 `SKILL.md`（Claude 桌面版要求每个 zip 只有一个）。用户按本示例自建 skill 时，再把文件改名为 `SKILL.md`。
 
 1. 让用户粘贴本周要点。
 2. 输出：一句话结论 + 3 条进展 + 1 条风险。

@@ -47,11 +47,29 @@ def parse_frontmatter(path: Path) -> tuple[dict, str]:
     return data, content
 
 
+def find_skill_md_files(skill_dir: Path) -> list[Path]:
+    """Return every path whose filename is SKILL.md (case-insensitive)."""
+    hits: list[Path] = []
+    for path in skill_dir.rglob("*"):
+        if path.is_file() and path.name.lower() == "skill.md":
+            hits.append(path)
+    return sorted(hits)
+
+
 def validate_skill(name: str) -> None:
     skill_dir = ROOT / name
     skill_md = skill_dir / "SKILL.md"
     if not skill_md.exists():
         fail(f"missing {skill_md}")
+    skill_mds = find_skill_md_files(skill_dir)
+    if len(skill_mds) != 1:
+        rels = ", ".join(str(p.relative_to(ROOT)) for p in skill_mds)
+        fail(
+            f"{skill_dir}: must contain exactly one SKILL.md (case-insensitive); "
+            f"found {len(skill_mds)}: {rels}"
+        )
+    if skill_mds[0].resolve() != skill_md.resolve():
+        fail(f"{skill_dir}: the sole SKILL.md must be at {skill_md.relative_to(ROOT)}")
     readme = skill_dir / "README.md"
     if not readme.exists():
         fail(f"missing {readme} (folder preview page required)")
@@ -96,12 +114,17 @@ def validate_skill(name: str) -> None:
     examples = skill_dir / "examples"
     if examples.exists():
         for path in sorted(examples.rglob("*")):
-            if path.is_file() and path.suffix.lower() in {".md", ".html", ".txt"}:
+            if not path.is_file() or path.suffix.lower() not in {".md", ".html", ".txt"}:
+                continue
+            # Empty Mac-only fix templates: no invented content; skip 虚构示例 requirement.
+            if "real-fix-records" in path.parts:
                 text = path.read_text(encoding="utf-8", errors="ignore")
-                if "虚构示例" not in text and "fictional example" not in text.lower():
-                    # Chinese marker required for user-facing examples
-                    if "虚构示例" not in text:
-                        fail(f"{path}: examples must contain「虚构示例」")
+                if "待实测" not in text:
+                    fail(f"{path}: real-fix-records templates must say 待实测")
+                continue
+            text = path.read_text(encoding="utf-8", errors="ignore")
+            if "虚构示例" not in text and "fictional example" not in text.lower():
+                fail(f"{path}: examples must contain「虚构示例」")
 
     triggers = ROOT / "tests" / "triggers" / f"{name}.md"
     if not triggers.exists():

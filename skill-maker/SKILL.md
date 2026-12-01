@@ -27,4 +27,4 @@ description: "Use when turning a reused prompt into an installable skill: guide 
 6. **自测前先做长度检查**：数一下 `description` 字符数；若要上传 Claude 桌面版 / claude.ai，必须 ≤ 200，否则先缩短再测。然后让用户写 5 句该触发、5 句不该触发。
 7. 讲理由：为什么 description 要比正文更「会触发」。
 
-规范要点见 `references/spec-checklist.md`。示例：`examples/weekly-report-skill/`（虚构示例）。
+规范要点见 `references/spec-checklist.md`。示例：`examples/weekly-report-skill/SKILL.example.md`（虚构示例；故意不用 `SKILL.md` 文件名，避免 zip 里出现两个）。
