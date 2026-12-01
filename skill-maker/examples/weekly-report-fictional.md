@@ -16,7 +16,7 @@
 2. description：写清「给领导写周报、用户会粘贴要点」
 3. 生成 `examples/weekly-report-skill/SKILL.example.md`
 4. 打包：`zip -r weekly-report-helper.zip weekly-report-helper/`
-5. 在 Claude 桌面版 Customize > Skills 上传并打开开关
+5. 在 Claude 桌面版侧边栏 Plugins（旧版叫 Customize）→ 上传 skill，并打开开关
 6. 用 5 句该触发、5 句不该触发自测
 
 完整 Mac 适配测试：**待 Mac 实测**。

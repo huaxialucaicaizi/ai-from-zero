@@ -61,7 +61,7 @@ flowchart LR
 出处：[创建自定义 skill](https://claude.com/docs/skills/how-to)。
 
 1. 下载本仓库已打好的 zip：[`../dist/ai-sources.zip`](../dist/ai-sources.zip)（也可在 GitHub 打开该文件后点 Raw / Download）。
-2. 打开 Claude 桌面版或 claude.ai，进入 **Customize > Skills**，上传该 zip。
+2. 打开 Claude 桌面版或 claude.ai，进入侧边栏 **Plugins**（旧版叫 Customize）→ 上传 skill。
 3. 打开该 skill 的开关后再提问。
 
 其他工具（Claude Code、Codex、WorkBuddy、DeepSeek Harness）见仓库总 [`README.md` 安装章节](../README.md#zh-install)。
@@ -149,7 +149,7 @@ A pasted “¥999 AI get-rich camp” page with fear marketing and income promis
 Source: [Create custom skills](https://claude.com/docs/skills/how-to).
 
 1. Download the ready-made zip: [`../dist/ai-sources.zip`](../dist/ai-sources.zip) (on GitHub, open the file and use Raw / Download).
-2. In Claude Desktop or claude.ai, open **Customize > Skills** and upload the zip.
+2. In Claude Desktop or claude.ai, open sidebar **Plugins** (formerly Customize) → upload skill.
 3. Turn the skill on, then ask.
 
 For Claude Code, Codex, WorkBuddy, and DeepSeek Harness, see the root [`README.md` install section](../README.md#en-install).

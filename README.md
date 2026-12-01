@@ -116,7 +116,7 @@ python3 scripts/build_single_file.py
 | **first-build · 第一个作品** | [`dist/first-build.zip`](./dist/first-build.zip) |
 | **skill-maker · 做自己的 skill** | [`dist/skill-maker.zip`](./dist/skill-maker.zip) |
 
-2. 打开 Claude 桌面版或 claude.ai，进入 **Customize > Skills**，上传对应 zip。
+2. 打开 Claude 桌面版或 claude.ai，进入侧边栏 **Plugins**（旧版叫 Customize）→ 上传 skill。
 3. 打开该 skill 的开关。
 4. 用自然语言提问；也可输入 `/` 手动点选 skill。
 
@@ -321,7 +321,7 @@ Sources: [Create custom skills](https://claude.com/docs/skills/how-to) · [Skill
 | **first-build · first build** | [`dist/first-build.zip`](./dist/first-build.zip) |
 | **skill-maker · skill maker** | [`dist/skill-maker.zip`](./dist/skill-maker.zip) |
 
-2. In Claude Desktop or claude.ai, open **Customize > Skills** and upload the zip.
+2. In Claude Desktop or claude.ai, open sidebar **Plugins** (formerly Customize) → upload skill.
 3. Turn the skill on.
 4. Ask in natural language, or type `/` to pick a skill.
 

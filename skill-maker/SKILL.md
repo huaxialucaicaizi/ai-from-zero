@@ -22,7 +22,7 @@ description: "Use when turning a reused prompt into an installable skill: guide 
 1. 问清什么时候该触发。
 2. 起 `name`（小写加连字符）→ 写 `description`（触发场景写清）。**长度上限分开写**：上传 Claude 桌面版 / claude.ai 时 **不超过 200 字符**（[官方 how-to](https://claude.com/docs/skills/how-to)）；其他工具按 [Agent Skills 规范](https://agentskills.io/specification) **不超过 1024 字符**。默认按 200 写，才能走桌面版上传。
 3. 整理成 `SKILL.md` 正文。
-4. **默认安装（Claude 桌面版）**：把文件夹打成 zip（顶层是 `<name>/SKILL.md`），在 Customize > Skills 上传并打开开关。详见 `references/install-table.md` 与 [官方 how-to](https://claude.com/docs/skills/how-to)。
+4. **默认安装（Claude 桌面版）**：把文件夹打成 zip（顶层是 `<name>/SKILL.md`），在侧边栏 Plugins（旧版叫 Customize）→ 上传 skill，并打开开关。详见 `references/install-table.md` 与 [官方 how-to](https://claude.com/docs/skills/how-to)。
 5. 可选：Claude Code / Codex / WorkBuddy / DeepSeek Harness 的目录或上传方式见同表。
 6. **自测前先做长度检查**：数一下 `description` 字符数；若要上传 Claude 桌面版 / claude.ai，必须 ≤ 200，否则先缩短再测。然后让用户写 5 句该触发、5 句不该触发。
 7. 讲理由：为什么 description 要比正文更「会触发」。
