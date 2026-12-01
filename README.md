@@ -283,6 +283,8 @@ Office skills for decks, data, design, and video hang under “use at work” in
 | [**first-build · first build**](./first-build/) | 🧪 Trial-ready (zip uploaded; feature trial pending) | Never coded? Build your first small web page anyway and gain confidence. | One sentence to a single-file page you can open locally |
 | [**skill-maker · skill maker**](./skill-maker/) | 🧪 Trial-ready (upload failed earlier; fixed this round, re-upload pending) | Stop rewriting the same prompts; package them into your own reusable skill. | Turn a reused prompt into an installable skill |
 
+Two status tiers: **✅ Tested** / **🧪 Trial-ready (not fully tested)**. Rui tried ai-sources, ai-for-my-job, prompt-coach, and setup-doctor on Claude Desktop (usable feedback; per-prompt results pending). first-build not tried yet; skill-maker upload failed earlier and is fixed pending re-upload. None are ✅.
+
 Every delivery includes a short reason for the key choice. Examples are marked as fictional examples.
 
 <a id="en-single"></a>
