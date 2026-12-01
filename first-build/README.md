@@ -15,7 +15,7 @@ flowchart LR
   ai_sources["ai-sources\n知道看什么"]
   prompt_coach["prompt-coach\n会提问"]
   setup_doctor["setup-doctor\n装上工具"]
-  first_build["**first-build**\n做出作品"]:::current
+  first_build["first-build\n做出作品"]:::current
   ai_for_my_job["ai-for-my-job\n用进工作"]
   skill_maker["skill-maker\n做自己的 skill"]
   ai_sources --> prompt_coach
@@ -103,7 +103,7 @@ flowchart LR
   ai_sources["ai-sources\nwhat to read"]
   prompt_coach["prompt-coach\nask clearly"]
   setup_doctor["setup-doctor\ninstall tools"]
-  first_build["**first-build**\nfirst build"]:::current
+  first_build["first-build\nfirst build"]:::current
   ai_for_my_job["ai-for-my-job\nuse at work"]
   skill_maker["skill-maker\nmake a skill"]
   ai_sources --> prompt_coach

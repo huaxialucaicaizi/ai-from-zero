@@ -17,7 +17,7 @@ flowchart LR
   setup_doctor["setup-doctor\n装上工具"]
   first_build["first-build\n做出作品"]
   ai_for_my_job["ai-for-my-job\n用进工作"]
-  skill_maker["**skill-maker**\n做自己的 skill"]:::current
+  skill_maker["skill-maker\n做自己的 skill"]:::current
   ai_sources --> prompt_coach
   prompt_coach --> setup_doctor
   setup_doctor --> first_build
@@ -104,7 +104,7 @@ flowchart LR
   setup_doctor["setup-doctor\ninstall tools"]
   first_build["first-build\nfirst build"]
   ai_for_my_job["ai-for-my-job\nuse at work"]
-  skill_maker["**skill-maker**\nmake a skill"]:::current
+  skill_maker["skill-maker\nmake a skill"]:::current
   ai_sources --> prompt_coach
   prompt_coach --> setup_doctor
   setup_doctor --> first_build

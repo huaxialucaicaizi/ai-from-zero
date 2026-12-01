@@ -12,7 +12,7 @@
 
 ```mermaid
 flowchart LR
-  ai_sources["**ai-sources**\n知道看什么"]:::current
+  ai_sources["ai-sources\n知道看什么"]:::current
   prompt_coach["prompt-coach\n会提问"]
   setup_doctor["setup-doctor\n装上工具"]
   first_build["first-build\n做出作品"]
@@ -100,7 +100,7 @@ zip -r ai-sources.zip ai-sources/
 
 ```mermaid
 flowchart LR
-  ai_sources["**ai-sources**\nwhat to read"]:::current
+  ai_sources["ai-sources\nwhat to read"]:::current
   prompt_coach["prompt-coach\nask clearly"]
   setup_doctor["setup-doctor\ninstall tools"]
   first_build["first-build\nfirst build"]
